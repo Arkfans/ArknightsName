@@ -1140,6 +1140,15 @@
   "act46side_zone3": {
     "zh_CN": "喀兰之心"
   },
+  "act46sre_zone1": {
+    "zh_CN": "圣巡之旅"
+  },
+  "act46sre_zone2": {
+    "zh_CN": "变革之路"
+  },
+  "act46sre_zone3": {
+    "zh_CN": "喀兰之心"
+  },
   "act47side_zone1": {
     "zh_CN": "天空生活展会"
   },
@@ -1700,6 +1709,15 @@
   },
   "permanent_sidestory_34_zone3": {
     "zh_CN": "绝缘石阶"
+  },
+  "permanent_sidestory_35_zone1": {
+    "zh_CN": "圣巡之旅"
+  },
+  "permanent_sidestory_35_zone2": {
+    "zh_CN": "变革之路"
+  },
+  "permanent_sidestory_35_zone3": {
+    "zh_CN": "喀兰之心"
   },
   "permanent_sidestory_3_zone1": {
     "en_US": "Downtown",

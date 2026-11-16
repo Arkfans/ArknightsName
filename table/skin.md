@@ -66,6 +66,7 @@ tip: 请善用浏览器的搜索功能
 | char_1044_hsgma2@whirlwind#11 | 一闪极意 | - | - |
 | char_1045_svash2@sale#20 | 雪覆伦城 | - | - |
 | char_1046_sbell2@ambienceSynesthesia#8 | 曙光祝颂 | - | - |
+| char_1047_halo2@striker#4 | 暗能质子 | - | - |
 | char_106_franka@ncg#1 | 林虹之间 | Rainforest, Me, Rainbow | 深緑にかかる虹 |
 | char_107_liskam@nian#2 | 春竜 | Spring Vouivre | 春竜 |
 | char_107_liskam@striker#1 | 超载 | Overload | オーバーロード |
@@ -218,6 +219,7 @@ tip: 请善用浏览器的搜索功能
 | char_242_otter@ghost#1 | 庭院寻梦尖兵 | Visionblazer in the Courtyard | 庭園の探夢者 |
 | char_243_waaifu@whirlwind#2 | 街道狂花 | Wild Flower of Street | ストリートフラワー |
 | char_245_cello@sale#12 | 无我唯识 | Diversity Oneness | 無我の唯一識 |
+| char_248_mgllan@epoque#60 | 绿影之下 | - | - |
 | char_248_mgllan@kitchen#1 | 回味冰霜雪 | Shaved-Ice Memories | やみつきかき氷 |
 | char_249_mlyss@ambienceSynesthesia#6 | 漫步于黄金之梦 | Golden Reverie | 黄金色の夢郷 |
 | char_249_mlyss@boc#8 | 新枝 | Young Branch | 新梢 |

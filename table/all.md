@@ -1507,6 +1507,7 @@ tip: 请善用浏览器的搜索功能
 | char_1044_hsgma2@whirlwind#11 | 一闪极意 | - | - |
 | char_1045_svash2@sale#20 | 雪覆伦城 | - | - |
 | char_1046_sbell2@ambienceSynesthesia#8 | 曙光祝颂 | - | - |
+| char_1047_halo2@striker#4 | 暗能质子 | - | - |
 | char_106_franka@ncg#1 | 林虹之间 | Rainforest, Me, Rainbow | 深緑にかかる虹 |
 | char_107_liskam@nian#2 | 春竜 | Spring Vouivre | 春竜 |
 | char_107_liskam@striker#1 | 超载 | Overload | オーバーロード |
@@ -1659,6 +1660,7 @@ tip: 请善用浏览器的搜索功能
 | char_242_otter@ghost#1 | 庭院寻梦尖兵 | Visionblazer in the Courtyard | 庭園の探夢者 |
 | char_243_waaifu@whirlwind#2 | 街道狂花 | Wild Flower of Street | ストリートフラワー |
 | char_245_cello@sale#12 | 无我唯识 | Diversity Oneness | 無我の唯一識 |
+| char_248_mgllan@epoque#60 | 绿影之下 | - | - |
 | char_248_mgllan@kitchen#1 | 回味冰霜雪 | Shaved-Ice Memories | やみつきかき氷 |
 | char_249_mlyss@ambienceSynesthesia#6 | 漫步于黄金之梦 | Golden Reverie | 黄金色の夢郷 |
 | char_249_mlyss@boc#8 | 新枝 | Young Branch | 新梢 |
@@ -4098,6 +4100,7 @@ Event | なないろのお茶会 |
 | act45sign | 感谢庆典前瞻签到 | Thank-You Celebration Prospective Login | 大感謝祭開催直前スタンプラリー |
 | act46side | 雪山降临1101 | - | - |
 | act46sign | 感谢庆典限时签到 | Thank-You Celebration Limited-Time Sign-In | 大感謝祭スタンプ |
+| act46sre | 雪山降临1101 | - | - |
 | act47side | 未许之地 | - | - |
 | act47sign | 感谢庆典补给签到 | Thank-You Celebration Sign-In Resupplies | 大感謝祭補給スタンプ |
 | act48side | 雅赛努斯复仇记 | - | - |
@@ -4667,6 +4670,7 @@ Event | なないろのお茶会 |
 | act44side_token_treasure_rep_1 | "宝物袋" | - | - |
 | act45side_token_puzzlepieces | 梦境拼图 | - | - |
 | act46side_token_detector | 雪地用多功能探测器 | - | - |
+| act46side_token_detector_rep_1 | 雪地用多功能探测器 | - | - |
 | act47side_token_bottle | 天空氧气瓶 | - | - |
 | act48side_token_ostracon | 投票用的陶片 | - | - |
 | act49side_token_draft | 未定稿 | - | - |
@@ -5735,6 +5739,7 @@ Event | なないろのお茶会 |
 | uni_set_samiRoom_2 | 萨米印象家具收藏包二 | Sami Impressions Furniture Pack II | サーミ風家具パックvol.2 |
 | uni_set_stage | 风雪过境家具收藏包 | Break the Ice Furniture Pack | 風雪一過家具パック |
 | uni_set_taiko | 祭典娱乐室收藏包 | - | - |
+| uni_set_tailorShop | 揭幕者们家具收藏包 | - | - |
 | uni_set_teaHouse | 将进酒家具收藏包 | Invitation to Wine Furniture Pack | 将進酒家具パック |
 | uni_set_trainStation | 追迹日落以西家具收藏包 | - | - |
 | uni_set_velvet | 月行水上家具收藏包 | - | - |
@@ -5759,6 +5764,7 @@ Event | なないろのお茶会 |
 | voucher_full_cathy | 凯瑟琳的私人信件 | - | - |
 | voucher_full_ceylon | 锡兰的私人信件 | Ceylon's Personal Letter | セイロンの手紙 |
 | voucher_full_coldst | 冰酿的私人信件 | - | - |
+| voucher_full_crosly | 弑君者的私人信件 | - | - |
 | voucher_full_flameb | 炎客的私人信件 | Flamebringer's Personal Letter | エンカクの手紙 |
 | voucher_full_folnic | 亚叶的私人信件 | Folinic's Personal Letter | フォリニックの手紙 |
 | voucher_full_forcer | 见行者的私人信件 | Enforcer's Personal Letter | エンフォーサーの手紙 |
@@ -10338,6 +10344,9 @@ Event | なないろのお茶会 |
 | act46side_zone1 | 圣巡之旅 | - | - |
 | act46side_zone2 | 变革之路 | - | - |
 | act46side_zone3 | 喀兰之心 | - | - |
+| act46sre_zone1 | 圣巡之旅 | - | - |
+| act46sre_zone2 | 变革之路 | - | - |
+| act46sre_zone3 | 喀兰之心 | - | - |
 | act47side_zone1 | 天空生活展会 | - | - |
 | act47side_zone2 | 逃离哥伦比亚 | - | - |
 | act48side_zone1 | 神殿仪式 | - | - |
@@ -10469,6 +10478,9 @@ Event | なないろのお茶会 |
 | permanent_sidestory_34_zone1 | 不夜街区 | - | - |
 | permanent_sidestory_34_zone2 | 锻冶旧迹 | - | - |
 | permanent_sidestory_34_zone3 | 绝缘石阶 | - | - |
+| permanent_sidestory_35_zone1 | 圣巡之旅 | - | - |
+| permanent_sidestory_35_zone2 | 变革之路 | - | - |
+| permanent_sidestory_35_zone3 | 喀兰之心 | - | - |
 | permanent_sidestory_3_zone1 | 下城区 | Downtown | 繁華街 |
 | permanent_sidestory_3_zone2 | 东部郊区 | Eastern Suburbs | 東部郊外 |
 | permanent_sidestory_4_zone1 | 议事高塔 | Capitol Spire | 大議事塔 |

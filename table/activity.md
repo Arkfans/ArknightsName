@@ -257,6 +257,7 @@ Event | なないろのお茶会 |
 | act45sign | 感谢庆典前瞻签到 | Thank-You Celebration Prospective Login | 大感謝祭開催直前スタンプラリー |
 | act46side | 雪山降临1101 | - | - |
 | act46sign | 感谢庆典限时签到 | Thank-You Celebration Limited-Time Sign-In | 大感謝祭スタンプ |
+| act46sre | 雪山降临1101 | - | - |
 | act47side | 未许之地 | - | - |
 | act47sign | 感谢庆典补给签到 | Thank-You Celebration Sign-In Resupplies | 大感謝祭補給スタンプ |
 | act48side | 雅赛努斯复仇记 | - | - |

@@ -10931,6 +10931,12 @@
       "zh_CN": "曙光祝颂"
     }
   },
+  "char_1047_halo2@striker#4": {
+    "type": "SKIN",
+    "names": {
+      "zh_CN": "暗能质子"
+    }
+  },
   "char_106_franka@ncg#1": {
     "type": "SKIN",
     "names": {
@@ -12109,6 +12115,12 @@
       "en_US": "Diversity Oneness",
       "ja_JP": "無我の唯一識",
       "zh_CN": "无我唯识"
+    }
+  },
+  "char_248_mgllan@epoque#60": {
+    "type": "SKIN",
+    "names": {
+      "zh_CN": "绿影之下"
     }
   },
   "char_248_mgllan@kitchen#1": {
@@ -30263,6 +30275,12 @@
       "zh_CN": "感谢庆典限时签到"
     }
   },
+  "act46sre": {
+    "type": "ACTIVITY",
+    "names": {
+      "zh_CN": "雪山降临1101"
+    }
+  },
   "act47side": {
     "type": "ACTIVITY",
     "names": {
@@ -34501,6 +34519,12 @@
     }
   },
   "act46side_token_detector": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "雪地用多功能探测器"
+    }
+  },
+  "act46side_token_detector_rep_1": {
     "type": "ITEM",
     "names": {
       "zh_CN": "雪地用多功能探测器"
@@ -42573,6 +42597,12 @@
       "zh_CN": "祭典娱乐室收藏包"
     }
   },
+  "uni_set_tailorShop": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "揭幕者们家具收藏包"
+    }
+  },
   "uni_set_teaHouse": {
     "type": "ITEM",
     "names": {
@@ -42747,6 +42777,12 @@
     "type": "ITEM",
     "names": {
       "zh_CN": "冰酿的私人信件"
+    }
+  },
+  "voucher_full_crosly": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "弑君者的私人信件"
     }
   },
   "voucher_full_flameb": {
@@ -76740,6 +76776,24 @@
       "zh_CN": "喀兰之心"
     }
   },
+  "act46sre_zone1": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "圣巡之旅"
+    }
+  },
+  "act46sre_zone2": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "变革之路"
+    }
+  },
+  "act46sre_zone3": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "喀兰之心"
+    }
+  },
   "act47side_zone1": {
     "type": "ZONE",
     "names": {
@@ -77692,6 +77746,24 @@
     "type": "ZONE",
     "names": {
       "zh_CN": "绝缘石阶"
+    }
+  },
+  "permanent_sidestory_35_zone1": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "圣巡之旅"
+    }
+  },
+  "permanent_sidestory_35_zone2": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "变革之路"
+    }
+  },
+  "permanent_sidestory_35_zone3": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "喀兰之心"
     }
   },
   "permanent_sidestory_3_zone1": {

@@ -1983,6 +1983,9 @@
   "act46side_token_detector": {
     "zh_CN": "雪地用多功能探测器"
   },
+  "act46side_token_detector_rep_1": {
+    "zh_CN": "雪地用多功能探测器"
+  },
   "act47side_token_bottle": {
     "zh_CN": "天空氧气瓶"
   },
@@ -6852,6 +6855,9 @@
   "uni_set_taiko": {
     "zh_CN": "祭典娱乐室收藏包"
   },
+  "uni_set_tailorShop": {
+    "zh_CN": "揭幕者们家具收藏包"
+  },
   "uni_set_teaHouse": {
     "en_US": "Invitation to Wine Furniture Pack",
     "ja_JP": "将進酒家具パック",
@@ -6955,6 +6961,9 @@
   },
   "voucher_full_coldst": {
     "zh_CN": "冰酿的私人信件"
+  },
+  "voucher_full_crosly": {
+    "zh_CN": "弑君者的私人信件"
   },
   "voucher_full_flameb": {
     "en_US": "Flamebringer's Personal Letter",
