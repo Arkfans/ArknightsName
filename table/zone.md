@@ -281,6 +281,8 @@ tip: 请善用浏览器的搜索功能
 | act55side_zone1 | 残照终尽 | - | - |
 | act55side_zone2 | 长冬初青 | - | - |
 | act55side_zone3 | 世纪之春 | - | - |
+| act56side_zone1 | 美梦时间 | - | - |
+| act56side_zone2 | 嬉闹惊梦 | - | - |
 | act5bossrush_zone1 | 强敌当前 | Threat Incoming | 強敵襲来 |
 | act5d0_zone1 | 下城区 | Downtown | 繁華街 |
 | act5d0_zone2 | 东部郊区 | Eastern Suburbs | 東部郊外 |

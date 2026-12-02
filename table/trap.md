@@ -563,6 +563,7 @@ tip: 请善用浏览器的搜索功能
 | trap_335_totalattack | 全场总攻击 | - | - |
 | trap_338_almytw | 能量束发生台 | - | - |
 | trap_339_tchray | “再度绽放” | - | - |
+| trap_340_dctnode | “觉醒道标” | - | - |
 | trap_341_dsjtzd | 自爆榴弹 | - | - |
 | trap_342_dsjhye | 翻板 | - | - |
 | trap_343_shmetr | 祭台 | - | - |

@@ -300,6 +300,9 @@
     "ja_JP": "戻ってきた羽獣",
     "zh_CN": "复还的羽兽"
   },
+  "story_buildr_set_2_story_1": {
+    "zh_CN": "幸运口味冰激凌"
+  },
   "story_cammou_set_1_story_1": {
     "en_US": "Unmanned Workshop",
     "ja_JP": "無人工場",
@@ -434,6 +437,9 @@
     "en_US": "A Fowl Through the Window",
     "ja_JP": "窓から飛び込んだ羽獣",
     "zh_CN": "飞进窗的羽兽"
+  },
+  "story_ctable_set_2_story_1": {
+    "zh_CN": "拂晓的乐声"
   },
   "story_ctrail_set_1_story_1": {
     "zh_CN": "迁徙前日"
@@ -1361,6 +1367,9 @@
   "story_reckpr_set_1_story_1": {
     "zh_CN": "何须剑"
   },
+  "story_renatu_set_1_story_1": {
+    "zh_CN": "星空下的归途"
+  },
   "story_rfalcn_set_1_story_1": {
     "zh_CN": "未来的痕迹"
   },
@@ -1811,6 +1820,9 @@
     "en_US": "Lone Dance at the Old Factory",
     "ja_JP": "古工場のダンス",
     "zh_CN": "老工厂里的一支舞"
+  },
+  "story_windft_set_2_story_1": {
+    "zh_CN": "有用无用"
   },
   "story_wintim_set_1_story_1": {
     "zh_CN": "覆录"

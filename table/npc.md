@@ -421,6 +421,7 @@ tip: 请善用浏览器的搜索功能
 |   | 珀耳 |   |   |
 | avg_4151_tinman_1 | 奇怪的路人 | Odd Passerby | ブリキ |
 |   | 锡人 | Tin Man | 奇妙な通行人 |
+| avg_4152_morphs_1 | 莫菲丝 | - | - |
 | avg_4155_talr_1 | 卢奇诺 | Apprentice Tailor | ルキーノ |
 |   | 裁缝店学徒 | Luchino | 見習いサルトリア |
 | avg_4162_cathy_1 | 凯瑟琳 | Catherine | キャサリン |
@@ -530,6 +531,11 @@ tip: 请善用浏览器的搜索功能
 | avg_4237_jcinta_1 | 嘉辛塔 | - | - |
 |   | 安洁莉娜&嘉辛塔 |   |   |
 |   | 衣着体面的少女 |   |   |
+| avg_4240_roland_1 | 罗兰 | - | - |
+| avg_4241_renatu_1 | 奥帕尔 | - | - |
+|   | 戴兜帽的女性 |   |   |
+|   | 邪恶巫婆？ |   |   |
+|   | 露希拉 |   |   |
 | avg_4244_tocka_1 | 费奥多尔 | - | - |
 | avg_4245_alga_1 | 奥尔佳 | - | - |
 | avg_4246_dminon_1 | 雷尔金？ | - | - |
@@ -587,6 +593,7 @@ tip: 请善用浏览器的搜索功能
 | avg_496_wdmane_1 | 狂野的骑士 | A Wild Knight | イヴォナ |
 |   | 艾沃娜 | Iwona | ワイルドな騎士 |
 | avg_497_ctable_1 | 晓歌 | Cantabile | カンタービレ |
+|   | 音乐老师 |   |   |
 | avg_499_kaitou_1 | 海因茨 | Heinz | ハインツ |
 | avg_502_Yato_1 | 夜刀 | Noir Corne | ノイルホーン |
 |   | 黑角 | Yato | ヤトウ |
@@ -606,32 +613,34 @@ tip: 请善用浏览器的搜索功能
 |   | 凹眼眶的掘墓人 | A Strange Passerby | アベル |
 |   | 卡西米尔村民 | Abel | エドガー |
 |   | 奇怪的路人？ | Community Hawker | クランタ |
-|   | 工人 | Community Resident | コミュニティの住民 |
-|   | 市民A | Diner D | コミュニティの露店商 |
-|   | 库兰塔 | Discouraged Worker | フェロン |
-|   | 店主 | Drunkard | 住民 |
-|   | 强壮的镇民 | Edgar | 作業員 |
-|   | 思索的信徒 | Excited Blacksmith | 元気になった労働者 |
-|   | 急躁的感染者 | Filon | 労働者 |
-|   | 惊恐的乘客 | Honest Villager | 坑夫？ |
-|   | 愉快的工人 | Infected Employee? | 嬉しそうな労働者 |
-|   | 感染者员工？ | Irritable Infected | 客D |
-|   | 村民A | Joyful Worker | 店主 |
-|   | 灰心丧气的工人 | Kuranta | 彫の深い墓掘り人 |
-|   | 爱哭鬼 | Miner ??? | 怪しい通行人？ |
-|   | 猎人弟弟 | Neighbor A | 息巻く感染者 |
-|   | 疲惫的工人 | Operating Crew | 感染者従業員？ |
-|   | 矿工？ | Pondering Follower | 村人 |
-|   | 社区小贩 | Spirited Worker | 村人A |
-|   | 社区居民 | Strong Townsfolk | 狩人の弟 |
-|   | 精神的工人 | Timid Miner | 疲れ切った労働者 |
-|   | 老实的村民 | Tired Worker | 考える信徒 |
-|   | 胆怯的工人 | Townsfolk | 臆病な労働者 |
-|   | 艾德格 | Villager A | 興奮している鍛冶職人 |
-|   | 菲隆 | Weary-eyed Gravedigger | 落胆した労働者 |
-|   | 邻居A | Worker | 誠実な村人 |
-|   | 醉汉 | Young Hunter | 酔っ払い |
-|   | 镇民 |   | 隣人A |
+|   | 威廉叔 | Community Resident | コミュニティの住民 |
+|   | 工人 | Diner D | コミュニティの露店商 |
+|   | 市民A | Discouraged Worker | フェロン |
+|   | 库兰塔 | Drunkard | 住民 |
+|   | 店主 | Edgar | 作業員 |
+|   | 强壮的镇民 | Excited Blacksmith | 元気になった労働者 |
+|   | 思索的信徒 | Filon | 労働者 |
+|   | 急躁的感染者 | Honest Villager | 坑夫？ |
+|   | 惊恐的乘客 | Infected Employee? | 嬉しそうな労働者 |
+|   | 愉快的工人 | Irritable Infected | 客D |
+|   | 感染者员工？ | Joyful Worker | 店主 |
+|   | 村民A | Kuranta | 彫の深い墓掘り人 |
+|   | 灰心丧气的工人 | Miner ??? | 怪しい通行人？ |
+|   | 爱哭鬼 | Neighbor A | 息巻く感染者 |
+|   | 猎人弟弟 | Operating Crew | 感染者従業員？ |
+|   | 疲惫的工人 | Pondering Follower | 村人 |
+|   | 矿工？ | Spirited Worker | 村人A |
+|   | 社区小贩 | Strong Townsfolk | 狩人の弟 |
+|   | 社区居民 | Timid Miner | 疲れ切った労働者 |
+|   | 精神的工人 | Tired Worker | 考える信徒 |
+|   | 老实的村民 | Townsfolk | 臆病な労働者 |
+|   | 胆怯的工人 | Villager A | 興奮している鍛冶職人 |
+|   | 艾德格 | Weary-eyed Gravedigger | 落胆した労働者 |
+|   | 菲隆 | Worker | 誠実な村人 |
+|   | 逞强的工人 | Young Hunter | 酔っ払い |
+|   | 邻居A |   | 隣人A |
+|   | 醉汉 |   |   |
+|   | 镇民 |   |   |
 |   | 阿贝尔 |   |   |
 |   | 食客D |   |   |
 | avg_npc_002 | 卡西米尔村民 | A Kazimierz Villager | だるそうなコミュニティ住民 |
@@ -657,11 +666,13 @@ tip: 请善用浏览器的搜索功能
 |   | 搜查队成员 | Rhodes Island Messenger | 明るい感染者 |
 |   | 旅行商人 | Search Team Member | 村人 |
 |   | 村民B | Shopkeeper | 村人B |
-|   | 激动的感染者 | Sinister Refugee | 競売する店員 |
-|   | 矿工们？ | Stone the Infected | 興奮する感染者 |
-|   | 社区电工 | Strong Pioneer | 調査隊隊員 |
-|   | 罗德岛信使 | Villager B | 陰険な難民 |
-|   | 老板 |   | 隣人B |
+|   | 梅森叔 | Sinister Refugee | 競売する店員 |
+|   | 激动的感染者 | Stone the Infected | 興奮する感染者 |
+|   | 矿工们？ | Strong Pioneer | 調査隊隊員 |
+|   | 社区电工 | Villager B | 陰険な難民 |
+|   | 罗德岛信使 |   | 隣人B |
+|   | 老板 |   |   |
+|   | 贪嘴的工人 |   |   |
 |   | 邻居B |   |   |
 |   | 阴沉的难民 |   |   |
 |   | 食客B |   |   |
@@ -686,39 +697,41 @@ tip: 请善用浏览器的搜索功能
 |   | 莉迪亚 |   |   |
 |   | 逃跑的女孩 |   |   |
 | avg_npc_005 | 农场老板 | A Kazimierz Villager | BBQハウスのマスター |
-|   | 卡西米尔村民 | Aging Resident | やかましい老人 |
-|   | 和善的村人 | Aging Worker | ウォーレン |
-|   | 工人吉姆斯 | BBQ Restaurant Owner | カジミエーシュの村人 |
-|   | 年老的村民 | Bread Vendor | カーター |
-|   | 年迈的工人 | Breakfast Stall Owner | ヨハン |
-|   | 年长的居民 | Elderly Villager | ワン |
-|   | 年长的镇民 | Elderly Worker | 一般感染者B |
-|   | 德叔 | Farm Owner | 八百屋 |
-|   | 忧虑的铁匠 | Grumpy Old Man | 労働者ジェームズ |
-|   | 感染者员工A | Humble Mayor | 屋台のパン売り |
-|   | 搬运工 | Hurrying Worker | 年老いた町民 |
-|   | 早餐店老板 | Infected Employee A | 年老いた農民 |
-|   | 普通感染者B | James the Worker | 店長 |
-|   | 朴实的镇长 | Johnny | 心配する鍛冶職人 |
-|   | 村民 | Kazimierz Villager | 怯える感染者 |
-|   | 村民C | Kind Villager | 惨めな店主 |
-|   | 村长 | Kurt Sr. | 感染者従業員A |
-|   | 民兵A | Militiaman A | 朝食店の店主 |
-|   | 沃廉 | Old Townsfolk | 村人 |
-|   | 流汗的工人 | Ordinary Infected B | 村人C |
-|   | 烤肉店老板 | Panic-stricken Shop Proprietor | 村長 |
-|   | 王阿伯 | Porter | 民兵A |
-|   | 皮乌拉 | Produce Vendor | 汗だくの労働者 |
-|   | 紧张的感染者 | Shopkeeper | 温厚な村人 |
-|   | 老板 | Sweating Worker | 老いた住民 |
-|   | 老科特 | Tense Infected | 老けている労働者 |
-|   | 老约翰 | Uncle Wong | 誠実な町長 |
-|   | 聒噪的老人 | Village Head | 農場主 |
-|   | 苍老的工人 | Village Headman | 運搬人 |
-|   | 菜贩 | Villager | 道を急ぐ労働者 |
-|   | 落魄的店主 | Villager C | 高齢の工員 |
-|   | 赶路的工人 | Wallen |   |
-|   | 面包摊主 | Worried Smith |   |
+|   | 动物园饲养员 | Aging Resident | やかましい老人 |
+|   | 卡西米尔村民 | Aging Worker | ウォーレン |
+|   | 和善的村人 | BBQ Restaurant Owner | カジミエーシュの村人 |
+|   | 工人吉姆斯 | Bread Vendor | カーター |
+|   | 年老的村民 | Breakfast Stall Owner | ヨハン |
+|   | 年迈的工人 | Elderly Villager | ワン |
+|   | 年长的居民 | Elderly Worker | 一般感染者B |
+|   | 年长的镇民 | Farm Owner | 八百屋 |
+|   | 德叔 | Grumpy Old Man | 労働者ジェームズ |
+|   | 忧虑的铁匠 | Humble Mayor | 屋台のパン売り |
+|   | 感染者员工A | Hurrying Worker | 年老いた町民 |
+|   | 搬运工 | Infected Employee A | 年老いた農民 |
+|   | 早餐店老板 | James the Worker | 店長 |
+|   | 普通感染者B | Johnny | 心配する鍛冶職人 |
+|   | 朴实的镇长 | Kazimierz Villager | 怯える感染者 |
+|   | 村民 | Kind Villager | 惨めな店主 |
+|   | 村民C | Kurt Sr. | 感染者従業員A |
+|   | 村长 | Militiaman A | 朝食店の店主 |
+|   | 民兵A | Old Townsfolk | 村人 |
+|   | 沃廉 | Ordinary Infected B | 村人C |
+|   | 流汗的工人 | Panic-stricken Shop Proprietor | 村長 |
+|   | 烤肉店老板 | Porter | 民兵A |
+|   | 王阿伯 | Produce Vendor | 汗だくの労働者 |
+|   | 皮乌拉 | Shopkeeper | 温厚な村人 |
+|   | 紧张的感染者 | Sweating Worker | 老いた住民 |
+|   | 老板 | Tense Infected | 老けている労働者 |
+|   | 老甘特 | Uncle Wong | 誠実な町長 |
+|   | 老科特 | Village Head | 農場主 |
+|   | 老约翰 | Village Headman | 運搬人 |
+|   | 聒噪的老人 | Villager | 道を急ぐ労働者 |
+|   | 苍老的工人 | Villager C | 高齢の工員 |
+|   | 菜贩 | Wallen |   |
+|   | 落魄的店主 | Worried Smith |   |
+|   | 赶路的工人 |   |   |
+|   | 面包摊主 |   |   |
 |   | 马丁 |   |   |
 | avg_npc_006 | 兴奋的村民 | A Spectating Infected | くたびれた労働者 |
 |   | 叼牙签的工人 | Bar Owner | アル |
@@ -970,6 +983,7 @@ tip: 请善用浏览器的搜索功能
 |   | 观众A |   | 通りすがりA |
 |   | 观众C |   |   |
 |   | 路人A |   |   |
+|   | 邮差 |   |   |
 |   | 顾客A |   |   |
 |   | 骑士竞技爱好者 |   |   |
 | avg_npc_022 | 女性游客 | Audience Member B | アロマショップ店主 |
@@ -982,8 +996,9 @@ tip: 请善用浏览器的搜索功能
 |   | 社区居民 | Manager | 観光客 |
 |   | 经纪人 | Shopkeeper A | 観光客B |
 |   | 观众B | Tourist | 観光客の女性 |
-|   | 顾客B | Tourist B | 観光客の女性A |
-|   | 香薰店店主 |   | 観客B |
+|   | 记者 | Tourist B | 観光客の女性A |
+|   | 顾客B |   | 観客B |
+|   | 香薰店店主 |   |   |
 | avg_npc_023_2 | 克洛宁 | Cronin | クローニン |
 | avg_npc_024 | 赫尔曼 | Herman | ヘルマン |
 | avg_npc_025_1 | 整合运动成员 | Patriot | パトリオット |
@@ -1222,21 +1237,22 @@ tip: 请善用浏览器的搜索功能
 |   | 慌乱的萨卡兹劫匪 | Quiet Sarkaz Worker | サルカズ戦士？ |
 |   | 格林 | Returned Mercenary | サルカズ殺し屋 |
 |   | 游击队萨卡兹 | Sarkaz Assassin | サルカズ謀反者 |
-|   | 萨卡兹佣兵 | Sarkaz Mercenary | サルカズ頭目 |
-|   | 萨卡兹佣兵领袖 | Sarkaz Mercenary A | バベルメンバー？ |
-|   | 萨卡兹劫匪 | Sarkaz Mercenary B | 傭兵隊長 |
-|   | 萨卡兹头目 | Sarkaz Mercenary Captain | 凶悪なサルカズ |
-|   | 萨卡兹战士 | Sarkaz Mercenary Leader | 凶悪なサルカズ強盗 |
-|   | 萨卡兹战士？ | Sarkaz Overseer | 奇妙な町民 |
-|   | 萨卡兹斥候队长 | Sarkaz Robber | 寡黙なサルカズ労働者 |
-|   | 萨卡兹杀手 | Sarkaz Scout Captain | 恐れるサルカズ兵士 |
-|   | 萨卡兹谋反者 | Sarkaz Traitor | 慌てるサルカズ強盗 |
-|   | 萨卡兹雇佣兵 | Sarkaz Warrior | 空腹の傭兵 |
-|   | 萨卡兹雇佣兵A | Sarkaz Warrior? | 興奮する傭兵 |
-|   | 萨卡兹雇佣兵B | Scared Sarkaz Soldier | 荒々しい傭兵 |
-|   | 萨卡兹雇佣兵队长 | Starving Mercenary | 遊撃隊サルカズ戦士 |
-|   | 雇佣兵队长 | Strange Townsfolk | 里帰りの傭兵 |
-|   | 饥饿的佣兵 |   | 風変わりな町民 |
+|   | 萨卡兹 | Sarkaz Mercenary | サルカズ頭目 |
+|   | 萨卡兹佣兵 | Sarkaz Mercenary A | バベルメンバー？ |
+|   | 萨卡兹佣兵领袖 | Sarkaz Mercenary B | 傭兵隊長 |
+|   | 萨卡兹劫匪 | Sarkaz Mercenary Captain | 凶悪なサルカズ |
+|   | 萨卡兹头目 | Sarkaz Mercenary Leader | 凶悪なサルカズ強盗 |
+|   | 萨卡兹战士 | Sarkaz Overseer | 奇妙な町民 |
+|   | 萨卡兹战士？ | Sarkaz Robber | 寡黙なサルカズ労働者 |
+|   | 萨卡兹斥候队长 | Sarkaz Scout Captain | 恐れるサルカズ兵士 |
+|   | 萨卡兹杀手 | Sarkaz Traitor | 慌てるサルカズ強盗 |
+|   | 萨卡兹谋反者 | Sarkaz Warrior | 空腹の傭兵 |
+|   | 萨卡兹雇佣兵 | Sarkaz Warrior? | 興奮する傭兵 |
+|   | 萨卡兹雇佣兵A | Scared Sarkaz Soldier | 荒々しい傭兵 |
+|   | 萨卡兹雇佣兵B | Starving Mercenary | 遊撃隊サルカズ戦士 |
+|   | 萨卡兹雇佣兵队长 | Strange Townsfolk | 里帰りの傭兵 |
+|   | 雇佣兵队长 |   | 風変わりな町民 |
+|   | 饥饿的佣兵 |   |   |
 |   | 魁梧的镇民 |   |   |
 | avg_npc_055 | 赦罪师 | Confessarius | 聴罪師 |
 | avg_npc_056 | 特蕾西娅 | Theresa | テレジア |
@@ -1566,6 +1582,7 @@ tip: 请善用浏览器的搜索功能
 |   | 鬼祟的叙拉古游客 |   |   |
 | avg_npc_1001_1 | 乐器店女老板 | Female Instrument Shop Owner | レストラン店長 |
 |   | 餐厅老板 | Restaurant Owner | 楽器屋女性店主 |
+|   | 餐馆老板 |   |   |
 | avg_npc_1002_1 | 冷饮店店主 | An Elder by the Roadside | アイス屋の店主 |
 |   | 同样不再疑惑的岛民 | Cold Drinks Shop Owner | アイス屋店主 |
 |   | 同样疑惑的岛民 | Elderly Shopkeeper | 年老いた店主 |
@@ -1618,6 +1635,7 @@ tip: 请善用浏览器的搜索功能
 |   | 蒂拉 | Tila | ティラ |
 |   | 黑钢情报小组成员 |   |   |
 | avg_npc_1041_1 | 前台 | Bank Manager | 銀行支店長 |
+|   | 审核人 |   |   |
 |   | 工作人员 |   |   |
 |   | 银行经理 |   |   |
 | avg_npc_1042_1 | 佩洛 | Anxious Man | コミュニティの住民 |
@@ -1943,6 +1961,7 @@ tip: 请善用浏览器的搜索功能
 |   | 工厂老板 | Foreign Merchant | 外国の豪商 |
 |   | 拍卖师 |   |   |
 |   | 班杰明议员 |   |   |
+|   | 编辑 |   |   |
 |   | 谄媚的贵族 |   |   |
 |   | 高级管理人员 |   |   |
 | avg_npc_1258_1 | 哥伦比亚商人B | Elegant Woman | 優美な女性 |
@@ -2223,6 +2242,7 @@ tip: 请善用浏览器的搜索功能
 |   | 格莱特 |   |   |
 |   | 瘦弱的萨卡兹 |   |   |
 |   | 胆怯的小病人 |   |   |
+|   | 萨卡兹男孩 |   |   |
 | avg_npc_1457_1 | 不服气的孩子 | Cherie | チェリー |
 |   | 小樱桃 | Clever Girl | 利発な女の子 |
 |   | 机灵的女孩 | Furnaceside Kid | 炉辺の子供 |
@@ -2745,17 +2765,18 @@ tip: 请善用浏览器的搜索功能
 |   | 殷勤的投资商 | Noble Man | 浮ついた男爵 |
 |   | 殷勤的男性 | Noblewoman and Wealthy Man | 焦る病人 |
 |   | 焦急的病人 | Obscured Merchant | 物腰柔らかな投資家 |
-|   | 看不清脸的商人 | Officer-in-Charge | 現地の裁判官B |
-|   | 破产商人 | Old Judge | 真面目な議員 |
-|   | 科威尔 | Pretentious Man | 破産した商人 |
-|   | 管家 | Representative Cooper | 老いた裁判官 |
-|   | 精明的贵族 | Senior Project Manager | 臆病な市民 |
-|   | 维多利亚旅人 | Timid Citizen | 貴族の女性＆金持ちの男性 |
-|   | 老法官 | Victorian Traveler | 貴族の男性 |
-|   | 胆怯的市民 | Wealthily-Dressed Man | 野心に満ちた男爵 |
-|   | 衣着富贵的男人 | Wealthy Man | 金持ちの男性 |
-|   | 谄媚的贵族 | Wildly Ambitious Baron | 顔の見えない商人 |
-|   | 贝希曼 | William | 風流人ぶる男 |
+|   | 男人 | Officer-in-Charge | 現地の裁判官B |
+|   | 看不清脸的商人 | Old Judge | 真面目な議員 |
+|   | 破产商人 | Pretentious Man | 破産した商人 |
+|   | 科威尔 | Representative Cooper | 老いた裁判官 |
+|   | 管家 | Senior Project Manager | 臆病な市民 |
+|   | 精明的贵族 | Timid Citizen | 貴族の女性＆金持ちの男性 |
+|   | 维多利亚旅人 | Victorian Traveler | 貴族の男性 |
+|   | 老法官 | Wealthily-Dressed Man | 野心に満ちた男爵 |
+|   | 胆怯的市民 | Wealthy Man | 金持ちの男性 |
+|   | 衣着富贵的男人 | Wildly Ambitious Baron | 顔の見えない商人 |
+|   | 谄媚的贵族 | William | 風流人ぶる男 |
+|   | 贝希曼 |   |   |
 |   | 贵族女性&富有的男性 |   |   |
 |   | 贵族男性 |   |   |
 |   | 轻浮的男爵 |   |   |
@@ -3002,7 +3023,8 @@ tip: 请善用浏览器的搜索功能
 |   | 迟钝的潘乔手下 |   |   |
 | avg_npc_1937_1 | 卡尔顿们 | - | - |
 |   | 莽撞的卡尔顿们 |   |   |
-| avg_npc_1938_1 | 沃尔夫 | - | - |
+| avg_npc_1938_1 | 柯迪 | - | - |
+|   | 沃尔夫 |   |   |
 | avg_npc_1939_1 | 睦的母亲 | - | - |
 | avg_npc_194 | 伏兵A | Ambush A | カジノの下っ端 |
 |   | 图利奥 | Bar Owner | カジノの従業員 |
@@ -3992,7 +4014,7 @@ tip: 请善用浏览器的搜索功能
 |   | 维多利亚士兵B | Victorian Soldier A | 穏やかな将校 |
 |   | 警备人员 | Victorian Soldier B | 精神が崩壊した兵士 |
 |   | 警备队长 | Young Soldier | 若い兵士 |
-|   |   |   | 警備隊員 |
+|   | 青涩的岗哨 |   | 警備隊員 |
 |   |   |   | 警備隊長 |
 | avg_npc_242 | “工程师” | 'Engineer' | 「エンジニア」 |
 |   | 不友好的男性 | Agitated Citizen | 「ランプライター」 |
@@ -4048,7 +4070,9 @@ tip: 请善用浏览器的搜索功能
 |   | 记者 | Wounded Youth | 負傷した青年 |
 |   | 逃离城市的手艺人 | Young Volunteer | 驚く通行人 |
 |   | 镇民A |   |   |
+|   | 队列中的人 |   |   |
 |   | 陌生的男子 |   |   |
+|   | 随性的看守 |   |   |
 |   | 餐馆店主 |   |   |
 | avg_npc_2420_1 | 塔露拉 | - | - |
 |   | 米拉娜&塔露拉 |   |   |
@@ -4069,26 +4093,28 @@ tip: 请善用浏览器的搜索功能
 |   | 和善的村民 | Cautious Servant | メイド |
 |   | 和善的镇民 | Chloe | 優しい村人 |
 |   | 塔拉流民 | Feeble Woman | 元気な女性患者 |
-|   | 女仆 | Frightened Woman | 恐れる女性 |
-|   | 帕萨多 | Infected Citizen | 悲しげな女性 |
-|   | 平静的感染者 | Information Broker | 情報仲介人 |
-|   | 忧心的女仆 | Kind Villager | 感染者市民 |
-|   | 恐惧的女性 | Lively Female Patient | 慌てる商人 |
-|   | 悲伤的女性 | Maid | 慌てる女性 |
-|   | 情报中间人 | Noble Sister | 憂うメイド |
-|   | 惊慌的商人 | Overwrought Taran Refugee | 無関心な通行人 |
-|   | 感染者市民 | Pained Refugee | 町人B |
-|   | 慌张的女士 | Panicked Merchant | 痩せた女性 |
-|   | 漠然的路人 | Pasado | 緊張したターラーの流民 |
-|   | 痛苦的难民 | Sorrowful Woman | 臆病な使用人 |
-|   | 瘦弱的女人 | Taran Refugee | 苦しむ難民 |
-|   | 精神的女病人 | Townsfolk B | 落ち着いた女性 |
-|   | 紧张的塔拉流民 | Worried Maid | 落ち着いた感染者 |
-|   | 谨小慎微的佣人 |   | 貴族の妹 |
+|   | 女人 | Frightened Woman | 恐れる女性 |
+|   | 女仆 | Infected Citizen | 悲しげな女性 |
+|   | 帕萨多 | Information Broker | 情報仲介人 |
+|   | 平静的感染者 | Kind Villager | 感染者市民 |
+|   | 忧心的女仆 | Lively Female Patient | 慌てる商人 |
+|   | 恐惧的女性 | Maid | 慌てる女性 |
+|   | 悲伤的女性 | Noble Sister | 憂うメイド |
+|   | 情报中间人 | Overwrought Taran Refugee | 無関心な通行人 |
+|   | 惊慌的商人 | Pained Refugee | 町人B |
+|   | 感染者市民 | Panicked Merchant | 痩せた女性 |
+|   | 慌张的女士 | Pasado | 緊張したターラーの流民 |
+|   | 漠然的路人 | Sorrowful Woman | 臆病な使用人 |
+|   | 痛苦的难民 | Taran Refugee | 苦しむ難民 |
+|   | 瘦弱的女人 | Townsfolk B | 落ち着いた女性 |
+|   | 精神的女病人 | Worried Maid | 落ち着いた感染者 |
+|   | 紧张的塔拉流民 |   | 貴族の妹 |
+|   | 谨小慎微的佣人 |   |   |
 |   | 贵族妹妹 |   |   |
 |   | 邻居B |   |   |
 |   | 镇定的女士 |   |   |
 |   | 镇民B |   |   |
+|   | 队列中的人 |   |   |
 | avg_npc_2430_1 | 卡德尔 | - | - |
 | avg_npc_2431_1 | 奥妮拉 | - | - |
 |   | 心急的战士 |   |   |
@@ -4192,6 +4218,7 @@ tip: 请善用浏览器的搜索功能
 |   | 尼克托 |   |   |
 | avg_npc_247 | “歌唱家” | 'The Immolator' | 「吟遊家」 |
 |   | “纵火家” | 'The Singer' | 「放火魔」 |
+| avg_npc_2479_1 | 露希拉 | - | - |
 | avg_npc_248 | “副官希尔” | 'Adjutant Hill' | 「副官ヒル」 |
 |   | 严厉的军官 | Adjutant Hill | ヴィクトリア兵 |
 |   | 兴奋的士兵 | Biting Officer | ヴィクトリア兵A |
@@ -4207,7 +4234,50 @@ tip: 请善用浏览器的搜索功能
 |   | 维多利亚士兵 | Victorian Soldier A | 辛辣な士官 |
 |   | 维多利亚守卫B | Victorian Soldier B | 都市防衛軍巡ら隊 |
 |   | 醉酒的议员 |   | 酔った議員 |
+| avg_npc_2480_1 | 女孩 | - | - |
+|   | 梅维 |   |   |
+| avg_npc_2481_1 | 柯迪 | - | - |
+| avg_npc_2482_1 | 西蒙 | - | - |
+| avg_npc_2483_1 | 有袋牙兽 | - | - |
+|   | 热情的有袋牙兽 |   |   |
+|   | 阿奇 |   |   |
+|   | 阿奇？ |   |   |
+| avg_npc_2484_1 | 妮可 | - | - |
+|   | 幼小的有袋牙兽 |   |   |
+|   | 有袋牙兽 |   |   |
+|   | 阿奇 |   |   |
+| avg_npc_2485_1 | 里奥 | - | - |
+| avg_npc_2486_1 | 拉尔森 | - | - |
+|   | 青年作家 |   |   |
+| avg_npc_2487_1 | 小树果 | - | - |
+|   | 扁嘴兽 |   |   |
+|   | 贪吃的扁嘴兽 |   |   |
+| avg_npc_2488_1 | 羽兽 | - | - |
+|   | 英俊皮特 |   |   |
+| avg_npc_2489_1 | 刺角小子 | - | - |
+|   | 大角小子 |   |   |
+|   | 好奇的角兽 |   |   |
+|   | 角兽 |   |   |
+| avg_npc_2490_1 | 严肃的骑警 | - | - |
+|   | 焦急的骑警 |   |   |
+| avg_npc_2491_1 | 冷酷的骑警 | - | - |
+|   | 认真的骑警 |   |   |
+|   | 骑警 |   |   |
+| avg_npc_2492_1 | 干练的骑警 | - | - |
+| avg_npc_2493_1 | 萨卡兹？ | - | - |
+|   | 认真的骑警 |   |   |
+|   | 邪恶巫婆的爪牙 |   |   |
+| avg_npc_2494_1 | 愤怒的骑警 | - | - |
+|   | 邪恶巫婆的手下 |   |   |
+| avg_npc_2495_1 | 母亲 | - | - |
+| avg_npc_2496_1 | 父亲 | - | - |
+|   | 男子 |   |   |
+| avg_npc_2497_1 | 男孩 | - | - |
+|   | 调皮的孩子 |   |   |
+| avg_npc_2499_1 | 帕特 | - | - |
 | avg_npc_249_1 | Touch | Touch | Touch |
+| avg_npc_2500_1 | 比尔 | - | - |
+| avg_npc_2501_1 | 玛丽·安 | - | - |
 | avg_npc_250_1 | 路人 | Kjarr | ヤエル |
 |   | 雅儿 | Passerby | 狩人？ |
 |   |   |   | 通行人 |
@@ -4465,6 +4535,9 @@ tip: 请善用浏览器的搜索功能
 |   | 感染者毕恩 | Nervous Infected | 慌てる労働者 |
 |   | 慌张的工人 | Nervous Worker | 緊張する感染者 |
 |   | 戈登 | Pale Man | 顔面蒼白の男 |
+|   | 沮丧的老工人 |   |   |
+|   | 疲劳的老工人 |   |   |
+|   | 精神的老工人 |   |   |
 |   | 紧张的公司职员 |   |   |
 |   | 紧张的感染者 |   |   |
 |   | 面色苍白的男子 |   |   |
@@ -4649,11 +4722,12 @@ tip: 请善用浏览器的搜索功能
 |   | 维多利亚守卫A | Stern Soldier | 刑務官 |
 |   | 维多利亚护卫 | Stressed Soldier | 無鉄砲な兵士 |
 |   | 维多利亚驻军 | Veteran Officer | 精悍な兵士 |
-|   | 联军士兵 | Victorian Barracks Officer | 緊張する兵士 |
-|   | 行刑的士兵 | Victorian Officer | 興奮した兵士 |
-|   | 资深的军官 | Victorian Sergeant | 赤鉄親衛隊隊員 |
-|   | 赤铁近卫队成员 | Victorian Soldier | 連合軍兵士 |
-|   | 高级军官 | Victorian Soldier? |   |
+|   | 老道的岗哨 | Victorian Barracks Officer | 緊張する兵士 |
+|   | 联军士兵 | Victorian Officer | 興奮した兵士 |
+|   | 行刑的士兵 | Victorian Sergeant | 赤鉄親衛隊隊員 |
+|   | 资深的军官 | Victorian Soldier | 連合軍兵士 |
+|   | 赤铁近卫队成员 | Victorian Soldier? |   |
+|   | 高级军官 |   |   |
 |   | 鲁莽的士兵 |   |   |
 | avg_npc_409_1 | 兴奋的军人 | Carefree Citizen | のんびりした市民 |
 |   | 悠闲的市民 | Excited Soldier | ヴィクトリア兵士 |
@@ -4712,15 +4786,18 @@ tip: 请善用浏览器的搜索功能
 |   | 加利 | Farmer | 口さがない使用人 |
 |   | 匆忙的男性 | Frantic Man | 怒った暴徒 |
 |   | 局促的市民 | Gali | 急いでいる男性 |
-|   | 愤怒的暴徒 | Gossipy Manservant | 新聞露店オーナー |
-|   | 报刊亭老板 | Hairdresser | 歓喜する住民 |
-|   | 欢呼的市民 | Impatient Citizen | 理髪師 |
-|   | 激动的居民 | Londinium Citizen | 興奮した住民 |
-|   | 激动的暴徒 | Messenger | 興奮した暴徒 |
-|   | 理发师 | Newsagent | 落ち着かない市民 |
-|   | 疑惑的居民 | Skeptical Citizen | 訝しむ住民 |
-|   | 疑惑的市民 | Tired Citizen | 農夫 |
-|   | 疲惫的市民 | Worked-Up Thug | 食堂管理員 |
+|   | 惊讶的路人 | Gossipy Manservant | 新聞露店オーナー |
+|   | 愤怒的暴徒 | Hairdresser | 歓喜する住民 |
+|   | 报刊亭老板 | Impatient Citizen | 理髪師 |
+|   | 报摊摊主 | Londinium Citizen | 興奮した住民 |
+|   | 欢呼的市民 | Messenger | 興奮した暴徒 |
+|   | 温和的男性 | Newsagent | 落ち着かない市民 |
+|   | 激动的居民 | Skeptical Citizen | 訝しむ住民 |
+|   | 激动的暴徒 | Tired Citizen | 農夫 |
+|   | 理发师 | Worked-Up Thug | 食堂管理員 |
+|   | 疑惑的居民 |   |   |
+|   | 疑惑的市民 |   |   |
+|   | 疲惫的市民 |   |   |
 |   | 食堂管理员 |   |   |
 | avg_npc_418_1 | 不再愤怒的居民 | Catastrophe Messenger | すらっとした発明家 |
 |   | 伤愈的荒地人 | Catastrophe Messenger? | やつれた女性 |
@@ -4733,19 +4810,24 @@ tip: 请善用浏览器的搜索功能
 |   | 塔梅卡 | Hesitant Citizen | 伯爵の従者 |
 |   | 天灾信使 | Ivy | 園芸店の店主 |
 |   | 天灾信使？ | Lanky Inventor | 天災トランスポーター |
-|   | 愤怒的居民 | Londinium Citizen | 天災トランスポーター？ |
-|   | 慌乱的女性 | Londinium Citizen B | 慌てる女性 |
-|   | 憔悴的女人 | New Teacher | 新任教師 |
-|   | 担忧的路人 | Panicked Woman | 模範軍看護師 |
-|   | 新老师 | Sanatorium Patient | 療養所患者 |
-|   | 犹豫的居民 | Strange Woman | 見知らぬ女性 |
-|   | 疗养院患者 | Tamika | 躊躇う住民 |
+|   | 女子 | Londinium Citizen | 天災トランスポーター？ |
+|   | 愤怒的居民 | Londinium Citizen B | 慌てる女性 |
+|   | 慌乱的女性 | New Teacher | 新任教師 |
+|   | 憔悴的女人 | Panicked Woman | 模範軍看護師 |
+|   | 担忧的路人 | Sanatorium Patient | 療養所患者 |
+|   | 新老师 | Strange Woman | 見知らぬ女性 |
+|   | 焦急的路人 | Tamika | 躊躇う住民 |
+|   | 犹豫的居民 |   |   |
+|   | 疗养院患者 |   |   |
 |   | 瘦高的发明者 |   |   |
 |   | 种植园工人 |   |   |
+|   | 自救军 |   |   |
 |   | 艾维 |   |   |
 |   | 菲林 |   |   |
 |   | 贝琳 |   |   |
+|   | 过路的好心人 |   |   |
 |   | 邻居A |   |   |
+|   | 队列中的人 |   |   |
 |   | 陌生女人 |   |   |
 |   | 面带愁容的女士 |   |   |
 | avg_npc_419_1 | “拖把头” | 'Mop-Head' | 「モップ頭」 |
@@ -4776,11 +4858,14 @@ tip: 请善用浏览器的搜索功能
 | avg_npc_421_1 | 冷漠的感染者 | Apathetic Taran Man | ギャングの構成員B |
 |   | 小有积蓄的农场主 | Gangster B | 冷たい感染者 |
 |   | 帮派分子B | Indifferent Infected | 少し蓄えのある農場主 |
-|   | 麻木的塔拉男性 | Skint Farmer | 無関心なターラー男性 |
-| avg_npc_422_1 | 勤快的守卫 | Diligent Guard | テキパキと働く守衛 |
-|   | 声音颤抖的队员 | Trembling Voice | ヴィクトリア兵士 |
-|   | 维多利亚士兵 | Victorian Sergeant | ヴィクトリア士官 |
-|   | 维多利亚士官 | Victorian Soldier | 震えた声の隊員 |
+|   | 队列中的人 | Skint Farmer | 無関心なターラー男性 |
+|   | 麻木的塔拉男性 |   |   |
+| avg_npc_422_1 | 严厉的大人 | Diligent Guard | テキパキと働く守衛 |
+|   | 严肃的看守 | Trembling Voice | ヴィクトリア兵士 |
+|   | 勤快的守卫 | Victorian Sergeant | ヴィクトリア士官 |
+|   | 声音颤抖的队员 | Victorian Soldier | 震えた声の隊員 |
+|   | 维多利亚士兵 |   |   |
+|   | 维多利亚士官 |   |   |
 | avg_npc_423_1 | 典范军士兵 | Excitable Soldier | ウォーカー |
 |   | 受伤的典范军士兵 | Exemplar | ヴィクトリア負傷兵 |
 |   | 受伤的士兵 | Injured Exemplar | 息を切らす兵士 |
@@ -4938,13 +5023,14 @@ tip: 请善用浏览器的搜索功能
 |   | 贵族侍从 | Townsfolk | 貴族の侍従 |
 |   | 镇民 |   |   |
 | avg_npc_497_1 | 丧气的感染者 | Cheerful Infected | うなだれる感染者 |
-|   | 和善的感染者 | Dispirited Infected | レオニー |
-|   | 围观的路人B | Expectant Audience Member | 優しい感染者 |
-|   | 坚强的感染者 | Friendly Infected | 明るい感染者 |
-|   | 开朗的感染者 | Leonie | 期待する観客 |
-|   | 村长 | Mayor | 村長 |
-|   | 满心期待的观众 | Onlooking Passerby B | 気丈な感染者 |
-|   | 长号 | Tough Infected | 見物人B |
+|   | 友善的古董店店主 | Dispirited Infected | レオニー |
+|   | 和善的感染者 | Expectant Audience Member | 優しい感染者 |
+|   | 围观的路人B | Friendly Infected | 明るい感染者 |
+|   | 坚强的感染者 | Leonie | 期待する観客 |
+|   | 开朗的感染者 | Mayor | 村長 |
+|   | 村长 | Onlooking Passerby B | 気丈な感染者 |
+|   | 满心期待的观众 | Tough Infected | 見物人B |
+|   | 长号 |   |   |
 |   | 雷奥妮 |   |   |
 | avg_npc_498_1 | 伯爵侍从 | Community Artist | ためらう感染者 |
 |   | 信使 | Daddy | コミュニティの画家 |
@@ -5010,15 +5096,16 @@ tip: 请善用浏览器的搜索功能
 |   | 哥伦比亚商贩 | Humble Secretary | 死体安置所の従業員 |
 |   | 哥伦比亚旅人 | Millais | 無礼な記者 |
 |   | 好事的市民 | Morgue Worker | 観光客 |
-|   | 尤里欧 | Police Officer | 記者B |
-|   | 局促的病人 | Reporter B | 記者？ |
-|   | 快递员 | Reporter? | 謙虚な秘書 |
-|   | 愉快的哥伦比亚人 | Rude Reporter | 警官 |
-|   | 拿着硬币的游客 | Street Hawker | 軽薄なクルビア人 |
-|   | 无礼的记者 | Surprised Tourist | 運転手 |
-|   | 男性医疗人员 | Suspicious Liberi | 配達員 |
-|   | 米莱斯 | Tourist With Coins | 酔っぱらった男 |
-|   | 莫斯比警探 | Vice President's Secretary | 驚く観光客 |
+|   | 审核工程师 | Police Officer | 記者B |
+|   | 尤里欧 | Reporter B | 記者？ |
+|   | 局促的病人 | Reporter? | 謙虚な秘書 |
+|   | 快递员 | Rude Reporter | 警官 |
+|   | 愉快的哥伦比亚人 | Street Hawker | 軽薄なクルビア人 |
+|   | 拿着硬币的游客 | Surprised Tourist | 運転手 |
+|   | 无礼的记者 | Suspicious Liberi | 配達員 |
+|   | 男性医疗人员 | Tourist With Coins | 酔っぱらった男 |
+|   | 米莱斯 | Vice President's Secretary | 驚く観光客 |
+|   | 莫斯比警探 |   |   |
 |   | 街边摊贩 |   |   |
 |   | 警察 |   |   |
 |   | 记者B |   |   |
@@ -5190,6 +5277,7 @@ tip: 请善用浏览器的搜索功能
 |   | 魁梧的男人 |   |   |
 | avg_npc_602_1 | 年迈的循兽 | - | - |
 |   | 扬尼 |   |   |
+|   | 查理二世 |   |   |
 | avg_npc_603_1 | “生命” | 'Life' | 「生命」 |
 |   | 麦哲伦 | Magallan | マゼラン |
 |   | 鼷兽 |   |   |
@@ -5234,8 +5322,8 @@ tip: 请善用浏览器的搜索功能
 | avg_npc_656_1 | 高文 | Gawain | ガヴェイン |
 | avg_npc_657_1 | “茉莉” | 'Molly' | 「モリ―」 |
 |   | 变形者集群 | Damazti Cluster | 「モリー」 |
-|   | 茉莉 | Molly | モリー |
-|   |   |   | 変形者 |
+|   | 教师 | Molly | モリー |
+|   | 茉莉 |   | 変形者 |
 | avg_npc_658_1 | 管家艾尔希 | Ailshie | 執事エルシー |
 | avg_npc_659_1 | “大扳手” | 'Big Wrench' | 「ビッグレンチ」 |
 |   | 不再不满的居民 | Downtrodden Man | やりきれない労働者 |
@@ -5247,32 +5335,39 @@ tip: 请善用浏览器的搜索功能
 |   | 孬眼神工友 | Wronged Worker | 落ち着かない議員 |
 |   | 局促的议员 |   |   |
 |   | 工厂负责人 |   |   |
+|   | 开心的老工人 |   |   |
 |   | 忧伤的人 |   |   |
+|   | 男子 |   |   |
 |   | 粗犷的议员 |   |   |
 |   | 维多利亚工人 |   |   |
+|   | 自救军 |   |   |
 | avg_npc_660_1 | 伦蒂尼姆工人 | Desperate Refugee | ロンディニウム工員 |
 |   | 伦蒂尼姆工人A | Emotional Worker | ロンディニウム工員A |
 |   | 修理铺钳工 | Enthusiastic Worker | 修理屋職人 |
-|   | 开心的工人 | Happy Worker | 取り乱す難民 |
-|   | 慌乱的难民 | Londinium Worker | 楽しげな工員 |
-|   | 激动的工人 | Londinium Worker A | 熱意ある工員 |
-|   | 热情的工人 | Panicked Refugee | 絶望した難民 |
-|   | 绝望的难民 | Repair Shop Machinist | 興奮する工員 |
+|   | 工人 | Happy Worker | 取り乱す難民 |
+|   | 开心的工人 | Londinium Worker | 楽しげな工員 |
+|   | 慌乱的难民 | Londinium Worker A | 熱意ある工員 |
+|   | 激动的工人 | Panicked Refugee | 絶望した難民 |
+|   | 热情的工人 | Repair Shop Machinist | 興奮する工員 |
+|   | 绝望的难民 |   |   |
 |   | 达维德 |   |   |
+|   | 高兴的老工人 |   |   |
 | avg_npc_661_1 | 伊尔莎 | Curious Girl | むっとする子供 |
 |   | 农民 | Disgusted Child | ホープ |
 |   | 夜烟/小柏莎 | Enthusiastic Student | マデリーン |
 |   | 天真的孩子 | Farmer | 囃し立てる生徒 |
-|   | 好奇的孩子 | Hollering Student | 嫌がる子供 |
-|   | 安 | Hope | 嫌そうな表情の子供 |
-|   | 小柏莎 | Innocent Child | 明るい生徒 |
-|   | 小藿普 | Madeline | 暴君 |
-|   | 排斥的孩童 | Old Man | 村人の子ども |
-|   | 暴君 | Repulsed Child | 無邪気な子供 |
-|   | 村民的孩子 | Sulking Child | 老人 |
-|   | 沉着的孩子 | Timid Child | 臆病な子供 |
-|   | 满脸厌恶的孩子 | Tyrant | 興味津々の子供 |
-|   | 热情的学生 | Villager's Child | 農民 |
+|   | 女孩 | Hollering Student | 嫌がる子供 |
+|   | 好奇的孩子 | Hope | 嫌そうな表情の子供 |
+|   | 安 | Innocent Child | 明るい生徒 |
+|   | 小柏莎 | Madeline | 暴君 |
+|   | 小藿普 | Old Man | 村人の子ども |
+|   | 懵懂的孩子 | Repulsed Child | 無邪気な子供 |
+|   | 排斥的孩童 | Sulking Child | 老人 |
+|   | 暴君 | Timid Child | 臆病な子供 |
+|   | 村民的孩子 | Tyrant | 興味津々の子供 |
+|   | 沉着的孩子 | Villager's Child | 農民 |
+|   | 满脸厌恶的孩子 |   |   |
+|   | 热情的学生 |   |   |
 |   | 玛德琳 |   |   |
 |   | 生闷气的孩子 |   |   |
 |   | 老人 |   |   |
@@ -5367,9 +5462,10 @@ tip: 请善用浏览器的搜索功能
 |   | 偷传纸条的学生 | Note-Passing Student | ゾラ |
 |   | 卢娜 | Rubio's Daughter | ルナ |
 |   | 卢比奥之女 | Selene | ルビオの娘 |
-|   | 害羞的孩子 | Shy Child | 小柄な女の子 |
-|   | 小贝蒂 | Thin Girl | 恥ずかしがる子供 |
-|   | 瑟琳 | Zola | 隠れてメモを回す生徒 |
+|   | 学琴的孩子 | Shy Child | 小柄な女の子 |
+|   | 害羞的孩子 | Thin Girl | 恥ずかしがる子供 |
+|   | 小贝蒂 | Zola | 隠れてメモを回す生徒 |
+|   | 瑟琳 |   |   |
 |   | 瘦小的女孩 |   |   |
 |   | 萝丝 |   |   |
 |   | 调皮的学生 |   |   |
@@ -5669,10 +5765,11 @@ tip: 请善用浏览器的搜索功能
 |   | 担忧的萨卡兹居民 | Frightened Sarkaz | 心配するサルカズ住民 |
 |   | 激动的萨卡兹 | Gang Leaders | 怯えるサルカズ住民 |
 |   | 激愤的平民 | Kazdelian Outskirter B | 激怒する平民 |
-|   | 紧张的女性 | Monastery Inhabitant | 緊張した女性 |
-|   | 罗德岛雇工 | Nervous Woman | 興奮するサルカズ |
-|   | 胆怯的萨卡兹居民 | Sarkaz Hunter | 陰気なギャングリーダー |
-|   | 萨卡兹猎人 | Street Hawker | 露天商 |
+|   | 男孩母亲 | Monastery Inhabitant | 緊張した女性 |
+|   | 紧张的女性 | Nervous Woman | 興奮するサルカズ |
+|   | 罗德岛雇工 | Sarkaz Hunter | 陰気なギャングリーダー |
+|   | 胆怯的萨卡兹居民 | Street Hawker | 露天商 |
+|   | 萨卡兹猎人 |   |   |
 |   | 街边摊贩 |   |   |
 |   | 阴沉的帮派首领 |   |   |
 | avg_npc_935_1 | “司机” | 'Driver' | 「運転手」 |

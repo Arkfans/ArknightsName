@@ -2108,6 +2108,9 @@
   "act55side_token_record": {
     "zh_CN": "失效的记录"
   },
+  "act56side_token_gift": {
+    "zh_CN": "小仙女的赠礼"
+  },
   "act5bossrush_milestone_point": {
     "en_US": "Trial EXP",
     "ja_JP": "試練経験値",
@@ -5461,6 +5464,9 @@
     "ja_JP": "ブリキの印",
     "zh_CN": "锡人的信物"
   },
+  "p_char_4152_morphs": {
+    "zh_CN": "莫菲丝的信物"
+  },
   "p_char_4155_talr": {
     "en_US": "Figurino's Token",
     "ja_JP": "フィグリーノの印",
@@ -5698,6 +5704,12 @@
     "en_US": "Blemishine's Token",
     "ja_JP": "ブレミシャインの印",
     "zh_CN": "瑕光的信物"
+  },
+  "p_char_4240_roland": {
+    "zh_CN": "罗兰的信物"
+  },
+  "p_char_4241_renatu": {
+    "zh_CN": "初旬的信物"
   },
   "p_char_4244_tocka": {
     "zh_CN": "冻河的信物"

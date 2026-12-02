@@ -2592,6 +2592,15 @@
     "ja_JP": "大胆不敵",
     "zh_CN": "无畏招架"
   },
+  "skchr_morphs_1": {
+    "zh_CN": "群星高高挂"
+  },
+  "skchr_morphs_2": {
+    "zh_CN": "闹钟静悄悄"
+  },
+  "skchr_morphs_3": {
+    "zh_CN": "美梦无尽时"
+  },
   "skchr_mortis_1": {
     "zh_CN": "多首野兽"
   },
@@ -3158,6 +3167,12 @@
     "ja_JP": "命の火種",
     "zh_CN": "生命火种"
   },
+  "skchr_renatu_1": {
+    "zh_CN": "无接触救助"
+  },
+  "skchr_renatu_2": {
+    "zh_CN": "标志重捕法"
+  },
   "skchr_rfalcn_2": {
     "en_US": "Drunken Bladedance",
     "ja_JP": "醉刃乱舞",
@@ -3212,6 +3227,12 @@
     "en_US": "Willing Burden",
     "ja_JP": "軛を背負う",
     "zh_CN": "自负此轭"
+  },
+  "skchr_roland_1": {
+    "zh_CN": "循心之所向"
+  },
+  "skchr_roland_2": {
+    "zh_CN": "行无涯之路"
   },
   "skchr_rope_1": {
     "en_US": "Hook Shot",
@@ -6101,6 +6122,9 @@
     "en_US": "Repertoire Announcement",
     "ja_JP": "カーテンコール",
     "zh_CN": "剧目宣告"
+  },
+  "sktok_dctnode_1": {
+    "zh_CN": "“觉醒道标”"
   },
   "sktok_dhdcr": {
     "en_US": "Generate",

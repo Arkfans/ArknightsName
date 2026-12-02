@@ -1273,6 +1273,18 @@ tip: 请善用浏览器的搜索功能
 | act55side_st03 | 孱弱的团结 | - | - |
 | act55side_st04 | 年轻的未来 | - | - |
 | act55side_tr01 | 战争的艺术 | - | - |
+| act56side_01 | 小仙女 | - | - |
+| act56side_02 | 藏宝屋 | - | - |
+| act56side_03 | 兔子洞 | - | - |
+| act56side_04 | 忘忧乡 | - | - |
+| act56side_05 | 告别日 | - | - |
+| act56side_06 | 旧回忆 | - | - |
+| act56side_07 | 冒险记 | - | - |
+| act56side_08 | 奇妙夜 | - | - |
+| act56side_st01 | 童话伊始 | - | - |
+| act56side_st02 | 遗失的心 | - | - |
+| act56side_st03 | 天明以后 | - | - |
+| act56side_tr01 | 幻想集 | - | - |
 | act5bossrush_01 | 严寒骤血 | Cold and Blood | 極寒に舞う血しぶき |
 | act5bossrush_02 | 无声破裂 | Silent Crack | 声なき破滅 |
 | act5bossrush_03 | 幕间重影 | Interlude of Shadows | 幕間の多重像 |

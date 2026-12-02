@@ -558,6 +558,9 @@ tip: 请善用浏览器的搜索功能
 | skchr_monstr_3 | 策略：熔毁 | Stratagem: Meltdown | 戦術：メルトダウン |
 | skchr_morgan_1 | 街头好手 | Professional Street Fighter | ストリートパンク |
 | skchr_morgan_2 | 无畏招架 | Dauntless Resistance | 大胆不敵 |
+| skchr_morphs_1 | 群星高高挂 | - | - |
+| skchr_morphs_2 | 闹钟静悄悄 | - | - |
+| skchr_morphs_3 | 美梦无尽时 | - | - |
 | skchr_mortis_1 | 多首野兽 | - | - |
 | skchr_mortis_2 | 破坏与滋养 | - | - |
 | skchr_mostma_2 | 荒时之锁 | Lock of Shattered Time | 時荒びの黒き錠 |
@@ -680,6 +683,8 @@ tip: 请善用浏览器的搜索功能
 | skchr_red_2 | 狼群 | Wolfpack | 群狼 |
 | skchr_reed2_2 | 枯荣共息 | Wither and Thrive | 盛衰を共に |
 | skchr_reed2_3 | 生命火种 | Ember of Life | 命の火種 |
+| skchr_renatu_1 | 无接触救助 | - | - |
+| skchr_renatu_2 | 标志重捕法 | - | - |
 | skchr_rfalcn_2 | 醉刃乱舞 | Drunken Bladedance | 醉刃乱舞 |
 | skchr_rfrost_1 | 陷阱部署 | Trap Deployment | トラップセット |
 | skchr_rfrost_2 | 击倒猎物 | Incapacitated Prey | リーサルパシュート |
@@ -691,6 +696,8 @@ tip: 请善用浏览器的搜索功能
 | skchr_robrta_1 | 叙拉古式上妆 | Siracusan-Style Makeup | シラクーザ式化粧術 |
 | skchr_robrta_2 | 全自动造型仪 | Full Auto Modeler | メイクアップマシン |
 | skchr_rockr_2 | 自负此轭 | Willing Burden | 軛を背負う |
+| skchr_roland_1 | 循心之所向 | - | - |
+| skchr_roland_2 | 行无涯之路 | - | - |
 | skchr_rope_1 | 勾爪发射 | Hook Shot | 鉤縄投擲 |
 | skchr_rope_2 | 复式勾爪 | Double Hook | 鉤縄二本流 |
 | skchr_rosesa_1 | 上佳的应急药呀 | Top-Notch Emergency Meds! | 急なケガにはこの薬！ |
@@ -1366,6 +1373,7 @@ tip: 请善用浏览器的搜索功能
 | sktok_ctlspy | 御龙：影丝蛛 | - | - |
 | sktok_ctlzog | 御龙：雷狼龙 | - | - |
 | sktok_dancdol | 剧目宣告 | Repertoire Announcement | カーテンコール |
+| sktok_dctnode_1 | “觉醒道标” | - | - |
 | sktok_dhdcr | 生成 | Generate | 生成 |
 | sktok_dhsb | 泵水 | Pump | 汲み上げ |
 | sktok_dhtl_1 | 阻流 | Throttle | 水流制御 |

@@ -648,6 +648,9 @@
     "ja_JP": "岐路幻影",
     "zh_CN": "歧路幻影"
   },
+  "char_188_helage@snow#9": {
+    "zh_CN": "严霜之下"
+  },
   "char_190_clour@epoque#43": {
     "en_US": "Playfellows",
     "ja_JP": "遊び相手",
@@ -2104,6 +2107,9 @@
   },
   "char_4202_haruka@iteration#6": {
     "zh_CN": "常世之幻"
+  },
+  "char_4203_kichi@epoque#61": {
+    "zh_CN": "幻梦奇境"
   },
   "char_4204_mantra@sightseer#4": {
     "zh_CN": "万籁俱寂"

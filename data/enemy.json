@@ -1216,7 +1216,7 @@
     "zh_CN": "萨卡兹狙击组长"
   },
   "enemy_10130_pycpok": {
-    "zh_CN": "碎壳螈\n"
+    "zh_CN": "碎壳螈\r\n"
   },
   "enemy_10130_pycpok_2": {
     "zh_CN": "大名碎壳螈"
@@ -1581,7 +1581,7 @@
     "zh_CN": "撬棍巡逻者"
   },
   "enemy_10193_ubhh_2": {
-    "zh_CN": "撬棍追捕者\n"
+    "zh_CN": "撬棍追捕者\r\n"
   },
   "enemy_10194_ubdg": {
     "zh_CN": "玻璃窗粉碎者"
@@ -1602,7 +1602,7 @@
     "zh_CN": "搏命享受者"
   },
   "enemy_10197_ublyb": {
-    "zh_CN": "酗酒滋事者\n"
+    "zh_CN": "酗酒滋事者\r\n"
   },
   "enemy_10197_ublyb_2": {
     "zh_CN": "酗酒斗殴者"
@@ -1771,7 +1771,7 @@
     "zh_CN": "凑热闹的矿工"
   },
   "enemy_10222_agtski_2": {
-    "zh_CN": "勇争第一的矿工\n"
+    "zh_CN": "勇争第一的矿工\r\n"
   },
   "enemy_10223_agtrac": {
     "zh_CN": "手推小矿车"
@@ -1795,10 +1795,10 @@
     "zh_CN": "好外号热衷者"
   },
   "enemy_10226_agprnk_2": {
-    "zh_CN": "惊艳事热衷者\n"
+    "zh_CN": "惊艳事热衷者\r\n"
   },
   "enemy_10227_agbomb": {
-    "zh_CN": "“惊喜信件”\n"
+    "zh_CN": "“惊喜信件”\r\n"
   },
   "enemy_10228_agball": {
     "zh_CN": "“美食的诱惑”"
@@ -1810,7 +1810,7 @@
     "zh_CN": "优雅刀技厨师"
   },
   "enemy_10229_agactr_2": {
-    "zh_CN": "炫目刀技厨师\n"
+    "zh_CN": "炫目刀技厨师\r\n"
   },
   "enemy_1022_dmage": {
     "en_US": "Sarkaz Caster",
@@ -1826,7 +1826,7 @@
     "zh_CN": "好心肠老板"
   },
   "enemy_10230_agkiro_2": {
-    "zh_CN": "热心肠老板\n"
+    "zh_CN": "热心肠老板\r\n"
   },
   "enemy_10231_agpack": {
     "zh_CN": "浮空信件"
@@ -1844,6 +1844,48 @@
     "ja_JP": "迷彩術師隊長",
     "zh_CN": "隐形术师组长"
   },
+  "enemy_10243_dctppr": {
+    "zh_CN": "飞天试卷"
+  },
+  "enemy_10243_dctppr_2": {
+    "zh_CN": "不及格试卷"
+  },
+  "enemy_10244_dctdog": {
+    "zh_CN": "“吱呀”邮差"
+  },
+  "enemy_10244_dctdog_2": {
+    "zh_CN": "“吱呀吱呀”邮差"
+  },
+  "enemy_10245_dcttur": {
+    "zh_CN": "邪恶钢笔"
+  },
+  "enemy_10245_dcttur_2": {
+    "zh_CN": "超级邪恶钢笔"
+  },
+  "enemy_10246_dcttus": {
+    "zh_CN": "“沉重的知识”"
+  },
+  "enemy_10246_dcttus_2": {
+    "zh_CN": "“沉重的知识”"
+  },
+  "enemy_10247_dctles": {
+    "zh_CN": "复仇向阳者"
+  },
+  "enemy_10247_dctles_2": {
+    "zh_CN": "火爆的复仇向阳者"
+  },
+  "enemy_10248_dctapm": {
+    "zh_CN": "林中怪屋"
+  },
+  "enemy_10248_dctapm_2": {
+    "zh_CN": "林中凶屋"
+  },
+  "enemy_10249_dctthf": {
+    "zh_CN": "“雨天抱怨”"
+  },
+  "enemy_10249_dctthf_2": {
+    "zh_CN": "强烈的“雨天抱怨”"
+  },
   "enemy_1024_mortar": {
     "en_US": "Mortar Gunner",
     "ja_JP": "砲兵",
@@ -1853,6 +1895,21 @@
     "en_US": "Mortar Gunner Leader",
     "ja_JP": "砲兵隊長",
     "zh_CN": "炮击组长"
+  },
+  "enemy_10250_dctmst": {
+    "zh_CN": "简单视力表"
+  },
+  "enemy_10250_dctmst_2": {
+    "zh_CN": "复杂视力表"
+  },
+  "enemy_10251_dctpmg": {
+    "zh_CN": "悠闲的萨卡兹巫师"
+  },
+  "enemy_10251_dctpmg_2": {
+    "zh_CN": "忙碌的萨卡兹巫师"
+  },
+  "enemy_10252_dctmcn": {
+    "zh_CN": "“梦境通讯”"
   },
   "enemy_10253_dsjxb": {
     "zh_CN": "“蚯蚓”"
@@ -6264,6 +6321,9 @@
   },
   "enemy_1596_agbmal": {
     "zh_CN": "“超惊喜信件”"
+  },
+  "enemy_1599_dctwch": {
+    "zh_CN": "“邪恶巫婆”"
   },
   "enemy_1602_blksnk": {
     "zh_CN": "不死的黑蛇"

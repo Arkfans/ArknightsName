@@ -68,6 +68,7 @@ tip: 请善用浏览器的搜索功能
 | story_bstalk_set_1_story_1 | 呼唤荒野 | The Wilds Do They Call | 荒野への呼びかけ |
 | story_bubble_set_1_story_1 | 勇者的试炼 | Trial For The Brave | 戦士の試練 |
 | story_buildr_set_1_story_1 | 复还的羽兽 | The Fowlbeast That Returned | 戻ってきた羽獣 |
+| story_buildr_set_2_story_1 | 幸运口味冰激凌 | - | - |
 | story_cammou_set_1_story_1 | 无人工房 | Unmanned Workshop | 無人工場 |
 | story_caper_set_1_story_1 | 快乐之地 | Happy Place | 楽しい場所 |
 | story_cast3_set_1_story_1 | 不朽 | Immortal | 不朽 |
@@ -97,6 +98,7 @@ tip: 请善用浏览器的搜索功能
 | story_crosly_set_1_story_1 | 欲摘其冠 | - | - |
 | story_crow_set_1_story_1 | 坚韧的羽毛 | Plumas de Tenacidad | 強靭な羽根 |
 | story_ctable_set_1_story_1 | 飞进窗的羽兽 | A Fowl Through the Window | 窓から飛び込んだ羽獣 |
+| story_ctable_set_2_story_1 | 拂晓的乐声 | - | - |
 | story_ctrail_set_1_story_1 | 迁徙前日 | - | - |
 | story_cutter_set_1_story_1 | 速食食品 | Meals, Ready-to-Eat | 携行食 |
 | story_dagda_set_1_story_1 | 脚步不停 | How She Strode Onward | 止まらない歩み |
@@ -297,6 +299,7 @@ tip: 请善用浏览器的搜索功能
 | story_ray_set_2_story_1 | 月下舞者 | - | - |
 | story_rdoc_set_1_story_1 | 模糊的面容 | Ambiguous Appearance | 朧げな面影 |
 | story_reckpr_set_1_story_1 | 何须剑 | - | - |
+| story_renatu_set_1_story_1 | 星空下的归途 | - | - |
 | story_rfalcn_set_1_story_1 | 未来的痕迹 | - | - |
 | story_rfalcn_set_2_story_1 | 第一道伤疤 | - | - |
 | story_rfrost_set_1_story_1 | 寻乡 | Searching for Home | 故郷をたどって |
@@ -394,6 +397,7 @@ tip: 请善用浏览器的搜索功能
 | story_whitw2_set_1_story_1 | 气味游戏 | - | - |
 | story_wildmn_set_1_story_1 | 憧憬 | Aspiration | 憧憬 |
 | story_windft_set_1_story_1 | 老工厂里的一支舞 | Lone Dance at the Old Factory | 古工場のダンス |
+| story_windft_set_2_story_1 | 有用无用 | - | - |
 | story_wintim_set_1_story_1 | 覆录 | - | - |
 | story_wscoot_set_1_story_1 | 只待天明 | - | - |
 | story_wulfen_set_1_story_1 | 最后一次探险 | - | - |

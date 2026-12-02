@@ -148,6 +148,7 @@ tip: 请善用浏览器的搜索功能
 | char_185_frncat@wild#7 | 营地炊烟 | Campfire Cooking Smoke | キャンプのお楽しみ |
 | char_187_ccheal@epoque#2 | 战医 | Combat Medic | 戦医 |
 | char_188_helage@boc#2 | 歧路幻影 | Octopath Illusion | 岐路幻影 |
+| char_188_helage@snow#9 | 严霜之下 | - | - |
 | char_190_clour@epoque#43 | 玩伴 | Playfellows | 遊び相手 |
 | char_192_falco@marthe#6 | 从容时刻 | Easy Time | イージータイム |
 | char_193_frostl@boc#4 | 破冰 | Breaking the Ice | 砕氷 |
@@ -469,6 +470,7 @@ tip: 请善用浏览器的搜索功能
 | char_4198_christ@epoque#56 | 底绒舞会 | - | - |
 | char_4199_makiri@sale#19 | 暮时宝光 | - | - |
 | char_4202_haruka@iteration#6 | 常世之幻 | - | - |
+| char_4203_kichi@epoque#61 | 幻梦奇境 | - | - |
 | char_4204_mantra@sightseer#4 | 万籁俱寂 | - | - |
 | char_4207_branch@yun#10 | 撷香霭 | - | - |
 | char_420_flamtl@game#2 | 小健将 | Sport For All | サイバー闘技者 |

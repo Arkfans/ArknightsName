@@ -328,6 +328,7 @@ tip: 请善用浏览器的搜索功能
 | char_4147_mitm | 渡桥 | Mitm | ミトム |
 | char_4148_philae | 菲莱 | Philae | フィラエ |
 | char_4151_tinman | 锡人 | Tin Man | ブリキ |
+| char_4152_morphs | 莫菲丝 | - | - |
 | char_4155_talr | 裁度 | Figurino | フィグリーノ |
 | char_415_flint | 燧石 | Flint | フリント |
 | char_4162_cathy | 凯瑟琳 | Catherine | キャサリン |
@@ -392,6 +393,8 @@ tip: 请善用浏览器的搜索功能
 | char_4236_tmslot | 时隙 | - | - |
 | char_4237_jcinta | 嘉辛塔 | - | - |
 | char_423_blemsh | 瑕光 | Blemishine | ブレミシャイン |
+| char_4240_roland | 罗兰 | - | - |
+| char_4241_renatu | 初旬 | - | - |
 | char_4244_tocka | 冻河 | - | - |
 | char_4245_alga | 奥尔佳 | - | - |
 | char_4246_dminon | 国度 | - | - |
@@ -547,6 +550,8 @@ tip: 请善用浏览器的搜索功能
 | token_10069_mcnist_mcgraf | 结构性原理 | - | - |
 | token_10070_aphris_pc | 中继器 | - | - |
 | token_10071_aglna2_agairp | “一会儿见！” | - | - |
+| token_10072_roland_rabbtr | 玛丽·安 | - | - |
+| token_10073_morphs_ghost | 卡尔顿 | - | - |
 | trap_079_allydonq | 猎潮的骑士 | Tide-Hunt Knight | 猟潮の騎士 |
 | trap_001_crate | 障碍物 | Roadblock | 障害物 |
 | trap_002_emp | 震撼装置 | Stun Generator | EMP発生装置 |
@@ -1106,6 +1111,7 @@ tip: 请善用浏览器的搜索功能
 | trap_335_totalattack | 全场总攻击 | - | - |
 | trap_338_almytw | 能量束发生台 | - | - |
 | trap_339_tchray | “再度绽放” | - | - |
+| trap_340_dctnode | “觉醒道标” | - | - |
 | trap_341_dsjtzd | 自爆榴弹 | - | - |
 | trap_342_dsjhye | 翻板 | - | - |
 | trap_343_shmetr | 祭台 | - | - |
@@ -1589,6 +1595,7 @@ tip: 请善用浏览器的搜索功能
 | char_185_frncat@wild#7 | 营地炊烟 | Campfire Cooking Smoke | キャンプのお楽しみ |
 | char_187_ccheal@epoque#2 | 战医 | Combat Medic | 戦医 |
 | char_188_helage@boc#2 | 歧路幻影 | Octopath Illusion | 岐路幻影 |
+| char_188_helage@snow#9 | 严霜之下 | - | - |
 | char_190_clour@epoque#43 | 玩伴 | Playfellows | 遊び相手 |
 | char_192_falco@marthe#6 | 从容时刻 | Easy Time | イージータイム |
 | char_193_frostl@boc#4 | 破冰 | Breaking the Ice | 砕氷 |
@@ -1910,6 +1917,7 @@ tip: 请善用浏览器的搜索功能
 | char_4198_christ@epoque#56 | 底绒舞会 | - | - |
 | char_4199_makiri@sale#19 | 暮时宝光 | - | - |
 | char_4202_haruka@iteration#6 | 常世之幻 | - | - |
+| char_4203_kichi@epoque#61 | 幻梦奇境 | - | - |
 | char_4204_mantra@sightseer#4 | 万籁俱寂 | - | - |
 | char_4207_branch@yun#10 | 撷香霭 | - | - |
 | char_420_flamtl@game#2 | 小健将 | Sport For All | サイバー闘技者 |
@@ -2473,8 +2481,27 @@ tip: 请善用浏览器的搜索功能
 | enemy_10232_aglina | 信使安洁莉娜 | - | - |
 | enemy_1023_jmage | 隐形术师 | Invisible Caster | 迷彩術師 |
 | enemy_1023_jmage_2 | 隐形术师组长 | Invisible Caster Leader | 迷彩術師隊長 |
+| enemy_10243_dctppr | 飞天试卷 | - | - |
+| enemy_10243_dctppr_2 | 不及格试卷 | - | - |
+| enemy_10244_dctdog | “吱呀”邮差 | - | - |
+| enemy_10244_dctdog_2 | “吱呀吱呀”邮差 | - | - |
+| enemy_10245_dcttur | 邪恶钢笔 | - | - |
+| enemy_10245_dcttur_2 | 超级邪恶钢笔 | - | - |
+| enemy_10246_dcttus | “沉重的知识” | - | - |
+| enemy_10246_dcttus_2 | “沉重的知识” | - | - |
+| enemy_10247_dctles | 复仇向阳者 | - | - |
+| enemy_10247_dctles_2 | 火爆的复仇向阳者 | - | - |
+| enemy_10248_dctapm | 林中怪屋 | - | - |
+| enemy_10248_dctapm_2 | 林中凶屋 | - | - |
+| enemy_10249_dctthf | “雨天抱怨” | - | - |
+| enemy_10249_dctthf_2 | 强烈的“雨天抱怨” | - | - |
 | enemy_1024_mortar | 炮手 | Mortar Gunner | 砲兵 |
 | enemy_1024_mortar_2 | 炮击组长 | Mortar Gunner Leader | 砲兵隊長 |
+| enemy_10250_dctmst | 简单视力表 | - | - |
+| enemy_10250_dctmst_2 | 复杂视力表 | - | - |
+| enemy_10251_dctpmg | 悠闲的萨卡兹巫师 | - | - |
+| enemy_10251_dctpmg_2 | 忙碌的萨卡兹巫师 | - | - |
+| enemy_10252_dctmcn | “梦境通讯” | - | - |
 | enemy_10253_dsjxb | “蚯蚓” | - | - |
 | enemy_10253_dsjxb_2 | “巨蚯蚓” | - | - |
 | enemy_10254_dsjarc | “蚊子” | - | - |
@@ -3376,6 +3403,7 @@ tip: 请善用浏览器的搜索功能
 | enemy_1594_presaint | 圣徒瓦列里奥 | - | - |
 | enemy_1595_agbmes | “酣睡飞行员” | - | - |
 | enemy_1596_agbmal | “超惊喜信件” | - | - |
+| enemy_1599_dctwch | “邪恶巫婆” | - | - |
 | enemy_1602_blksnk | 不死的黑蛇 | - | - |
 | enemy_1602_blksnk2 | 不死的黑蛇 | - | - |
 | enemy_1603_hlystp | 最后的圣愚 | - | - |
@@ -4132,6 +4160,7 @@ Event | なないろのお茶会 |
 | act54sign | 感谢庆典前瞻签到 | - | - |
 | act55side | 时间啊，向前！ | - | - |
 | act55sign | 感谢庆典累计签到 | - | - |
+| act56side | 星星不愿入睡 | - | - |
 | act56sign | 感谢庆典累计签到 | - | - |
 | act57sign | 跨年纪念签到活动 | - | - |
 | act58sign | 狩猎时光 | - | - |
@@ -4708,6 +4737,7 @@ Event | なないろのお茶会 |
 | act53side_token_photo | 沿途的点滴 | - | - |
 | act54side_token_tape | 旧磁带 | - | - |
 | act55side_token_record | 失效的记录 | - | - |
+| act56side_token_gift | 小仙女的赠礼 | - | - |
 | act5bossrush_milestone_point | 试炼经验 | Trial EXP | 試練経験値 |
 | act5bossrush_relic_01 | 限压解除 | Unlimited Pressure | リミッター解除 |
 | act5bossrush_relic_02 | 链式激活 | Chain Activation | 連鎖式起動 |
@@ -5423,6 +5453,7 @@ Event | なないろのお茶会 |
 | p_char_4147_mitm | 渡桥的信物 | Mitm's Token | ミトムの印 |
 | p_char_4148_philae | 菲莱的信物 | Philae's Token | フィラエの印 |
 | p_char_4151_tinman | 锡人的信物 | Tin Man's Token | ブリキの印 |
+| p_char_4152_morphs | 莫菲丝的信物 | - | - |
 | p_char_4155_talr | 裁度的信物 | Figurino's Token | フィグリーノの印 |
 | p_char_415_flint | 燧石的信物 | Flint's Token | フリントの印 |
 | p_char_4162_cathy | 凯瑟琳的信物 | Catherine's Token | キャサリンの印 |
@@ -5487,6 +5518,8 @@ Event | なないろのお茶会 |
 | p_char_4236_tmslot | 时隙的信物 | - | - |
 | p_char_4237_jcinta | 嘉辛塔的信物 | - | - |
 | p_char_423_blemsh | 瑕光的信物 | Blemishine's Token | ブレミシャインの印 |
+| p_char_4240_roland | 罗兰的信物 | - | - |
+| p_char_4241_renatu | 初旬的信物 | - | - |
 | p_char_4244_tocka | 冻河的信物 | - | - |
 | p_char_4245_alga | 奥尔佳的信物 | - | - |
 | p_char_4246_dminon | 国度的信物 | - | - |
@@ -6003,6 +6036,7 @@ Event | なないろのお茶会 |
 | SINGLE_75_0_1 | 确定性混沌 | - | - |
 | SINGLE_75_0_3 | 永不落幕 | - | - |
 | SINGLE_78_0_1 | 海渊巡游 | - | - |
+| SINGLE_80_0_1 | 惊奇幻想夜 | - | - |
 | SPECIAL_54_0_5 | 定向甄选 | - | - |
 | SPECIAL_59_0_3 | 定向甄选 | - | - |
 | SPECIAL_61_0_3 | 定向甄选 | - | - |
@@ -6699,6 +6733,9 @@ Event | なないろのお茶会 |
 | skchr_monstr_3 | 策略：熔毁 | Stratagem: Meltdown | 戦術：メルトダウン |
 | skchr_morgan_1 | 街头好手 | Professional Street Fighter | ストリートパンク |
 | skchr_morgan_2 | 无畏招架 | Dauntless Resistance | 大胆不敵 |
+| skchr_morphs_1 | 群星高高挂 | - | - |
+| skchr_morphs_2 | 闹钟静悄悄 | - | - |
+| skchr_morphs_3 | 美梦无尽时 | - | - |
 | skchr_mortis_1 | 多首野兽 | - | - |
 | skchr_mortis_2 | 破坏与滋养 | - | - |
 | skchr_mostma_2 | 荒时之锁 | Lock of Shattered Time | 時荒びの黒き錠 |
@@ -6821,6 +6858,8 @@ Event | なないろのお茶会 |
 | skchr_red_2 | 狼群 | Wolfpack | 群狼 |
 | skchr_reed2_2 | 枯荣共息 | Wither and Thrive | 盛衰を共に |
 | skchr_reed2_3 | 生命火种 | Ember of Life | 命の火種 |
+| skchr_renatu_1 | 无接触救助 | - | - |
+| skchr_renatu_2 | 标志重捕法 | - | - |
 | skchr_rfalcn_2 | 醉刃乱舞 | Drunken Bladedance | 醉刃乱舞 |
 | skchr_rfrost_1 | 陷阱部署 | Trap Deployment | トラップセット |
 | skchr_rfrost_2 | 击倒猎物 | Incapacitated Prey | リーサルパシュート |
@@ -6832,6 +6871,8 @@ Event | なないろのお茶会 |
 | skchr_robrta_1 | 叙拉古式上妆 | Siracusan-Style Makeup | シラクーザ式化粧術 |
 | skchr_robrta_2 | 全自动造型仪 | Full Auto Modeler | メイクアップマシン |
 | skchr_rockr_2 | 自负此轭 | Willing Burden | 軛を背負う |
+| skchr_roland_1 | 循心之所向 | - | - |
+| skchr_roland_2 | 行无涯之路 | - | - |
 | skchr_rope_1 | 勾爪发射 | Hook Shot | 鉤縄投擲 |
 | skchr_rope_2 | 复式勾爪 | Double Hook | 鉤縄二本流 |
 | skchr_rosesa_1 | 上佳的应急药呀 | Top-Notch Emergency Meds! | 急なケガにはこの薬！ |
@@ -7507,6 +7548,7 @@ Event | なないろのお茶会 |
 | sktok_ctlspy | 御龙：影丝蛛 | - | - |
 | sktok_ctlzog | 御龙：雷狼龙 | - | - |
 | sktok_dancdol | 剧目宣告 | Repertoire Announcement | カーテンコール |
+| sktok_dctnode_1 | “觉醒道标” | - | - |
 | sktok_dhdcr | 生成 | Generate | 生成 |
 | sktok_dhsb | 泵水 | Pump | 汲み上げ |
 | sktok_dhtl_1 | 阻流 | Throttle | 水流制御 |
@@ -9325,6 +9367,18 @@ Event | なないろのお茶会 |
 | act55side_st03 | 孱弱的团结 | - | - |
 | act55side_st04 | 年轻的未来 | - | - |
 | act55side_tr01 | 战争的艺术 | - | - |
+| act56side_01 | 小仙女 | - | - |
+| act56side_02 | 藏宝屋 | - | - |
+| act56side_03 | 兔子洞 | - | - |
+| act56side_04 | 忘忧乡 | - | - |
+| act56side_05 | 告别日 | - | - |
+| act56side_06 | 旧回忆 | - | - |
+| act56side_07 | 冒险记 | - | - |
+| act56side_08 | 奇妙夜 | - | - |
+| act56side_st01 | 童话伊始 | - | - |
+| act56side_st02 | 遗失的心 | - | - |
+| act56side_st03 | 天明以后 | - | - |
+| act56side_tr01 | 幻想集 | - | - |
 | act5bossrush_01 | 严寒骤血 | Cold and Blood | 極寒に舞う血しぶき |
 | act5bossrush_02 | 无声破裂 | Silent Crack | 声なき破滅 |
 | act5bossrush_03 | 幕间重影 | Interlude of Shadows | 幕間の多重像 |
@@ -10371,6 +10425,8 @@ Event | なないろのお茶会 |
 | act55side_zone1 | 残照终尽 | - | - |
 | act55side_zone2 | 长冬初青 | - | - |
 | act55side_zone3 | 世纪之春 | - | - |
+| act56side_zone1 | 美梦时间 | - | - |
+| act56side_zone2 | 嬉闹惊梦 | - | - |
 | act5bossrush_zone1 | 强敌当前 | Threat Incoming | 強敵襲来 |
 | act5d0_zone1 | 下城区 | Downtown | 繁華街 |
 | act5d0_zone2 | 东部郊区 | Eastern Suburbs | 東部郊外 |
@@ -10593,6 +10649,7 @@ Event | なないろのお茶会 |
 | story_bstalk_set_1_story_1 | 呼唤荒野 | The Wilds Do They Call | 荒野への呼びかけ |
 | story_bubble_set_1_story_1 | 勇者的试炼 | Trial For The Brave | 戦士の試練 |
 | story_buildr_set_1_story_1 | 复还的羽兽 | The Fowlbeast That Returned | 戻ってきた羽獣 |
+| story_buildr_set_2_story_1 | 幸运口味冰激凌 | - | - |
 | story_cammou_set_1_story_1 | 无人工房 | Unmanned Workshop | 無人工場 |
 | story_caper_set_1_story_1 | 快乐之地 | Happy Place | 楽しい場所 |
 | story_cast3_set_1_story_1 | 不朽 | Immortal | 不朽 |
@@ -10622,6 +10679,7 @@ Event | なないろのお茶会 |
 | story_crosly_set_1_story_1 | 欲摘其冠 | - | - |
 | story_crow_set_1_story_1 | 坚韧的羽毛 | Plumas de Tenacidad | 強靭な羽根 |
 | story_ctable_set_1_story_1 | 飞进窗的羽兽 | A Fowl Through the Window | 窓から飛び込んだ羽獣 |
+| story_ctable_set_2_story_1 | 拂晓的乐声 | - | - |
 | story_ctrail_set_1_story_1 | 迁徙前日 | - | - |
 | story_cutter_set_1_story_1 | 速食食品 | Meals, Ready-to-Eat | 携行食 |
 | story_dagda_set_1_story_1 | 脚步不停 | How She Strode Onward | 止まらない歩み |
@@ -10822,6 +10880,7 @@ Event | なないろのお茶会 |
 | story_ray_set_2_story_1 | 月下舞者 | - | - |
 | story_rdoc_set_1_story_1 | 模糊的面容 | Ambiguous Appearance | 朧げな面影 |
 | story_reckpr_set_1_story_1 | 何须剑 | - | - |
+| story_renatu_set_1_story_1 | 星空下的归途 | - | - |
 | story_rfalcn_set_1_story_1 | 未来的痕迹 | - | - |
 | story_rfalcn_set_2_story_1 | 第一道伤疤 | - | - |
 | story_rfrost_set_1_story_1 | 寻乡 | Searching for Home | 故郷をたどって |
@@ -10919,6 +10978,7 @@ Event | なないろのお茶会 |
 | story_whitw2_set_1_story_1 | 气味游戏 | - | - |
 | story_wildmn_set_1_story_1 | 憧憬 | Aspiration | 憧憬 |
 | story_windft_set_1_story_1 | 老工厂里的一支舞 | Lone Dance at the Old Factory | 古工場のダンス |
+| story_windft_set_2_story_1 | 有用无用 | - | - |
 | story_wintim_set_1_story_1 | 覆录 | - | - |
 | story_wscoot_set_1_story_1 | 只待天明 | - | - |
 | story_wulfen_set_1_story_1 | 最后一次探险 | - | - |

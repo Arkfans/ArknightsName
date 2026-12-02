@@ -479,6 +479,7 @@ tip: 请善用浏览器的搜索功能
 | act53side_token_photo | 沿途的点滴 | - | - |
 | act54side_token_tape | 旧磁带 | - | - |
 | act55side_token_record | 失效的记录 | - | - |
+| act56side_token_gift | 小仙女的赠礼 | - | - |
 | act5bossrush_milestone_point | 试炼经验 | Trial EXP | 試練経験値 |
 | act5bossrush_relic_01 | 限压解除 | Unlimited Pressure | リミッター解除 |
 | act5bossrush_relic_02 | 链式激活 | Chain Activation | 連鎖式起動 |
@@ -1194,6 +1195,7 @@ tip: 请善用浏览器的搜索功能
 | p_char_4147_mitm | 渡桥的信物 | Mitm's Token | ミトムの印 |
 | p_char_4148_philae | 菲莱的信物 | Philae's Token | フィラエの印 |
 | p_char_4151_tinman | 锡人的信物 | Tin Man's Token | ブリキの印 |
+| p_char_4152_morphs | 莫菲丝的信物 | - | - |
 | p_char_4155_talr | 裁度的信物 | Figurino's Token | フィグリーノの印 |
 | p_char_415_flint | 燧石的信物 | Flint's Token | フリントの印 |
 | p_char_4162_cathy | 凯瑟琳的信物 | Catherine's Token | キャサリンの印 |
@@ -1258,6 +1260,8 @@ tip: 请善用浏览器的搜索功能
 | p_char_4236_tmslot | 时隙的信物 | - | - |
 | p_char_4237_jcinta | 嘉辛塔的信物 | - | - |
 | p_char_423_blemsh | 瑕光的信物 | Blemishine's Token | ブレミシャインの印 |
+| p_char_4240_roland | 罗兰的信物 | - | - |
+| p_char_4241_renatu | 初旬的信物 | - | - |
 | p_char_4244_tocka | 冻河的信物 | - | - |
 | p_char_4245_alga | 奥尔佳的信物 | - | - |
 | p_char_4246_dminon | 国度的信物 | - | - |

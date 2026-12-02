@@ -328,6 +328,7 @@ tip: 请善用浏览器的搜索功能
 | char_4147_mitm | 渡桥 | Mitm | ミトム |
 | char_4148_philae | 菲莱 | Philae | フィラエ |
 | char_4151_tinman | 锡人 | Tin Man | ブリキ |
+| char_4152_morphs | 莫菲丝 | - | - |
 | char_4155_talr | 裁度 | Figurino | フィグリーノ |
 | char_415_flint | 燧石 | Flint | フリント |
 | char_4162_cathy | 凯瑟琳 | Catherine | キャサリン |
@@ -392,6 +393,8 @@ tip: 请善用浏览器的搜索功能
 | char_4236_tmslot | 时隙 | - | - |
 | char_4237_jcinta | 嘉辛塔 | - | - |
 | char_423_blemsh | 瑕光 | Blemishine | ブレミシャイン |
+| char_4240_roland | 罗兰 | - | - |
+| char_4241_renatu | 初旬 | - | - |
 | char_4244_tocka | 冻河 | - | - |
 | char_4245_alga | 奥尔佳 | - | - |
 | char_4246_dminon | 国度 | - | - |

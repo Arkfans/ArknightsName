@@ -79,4 +79,6 @@ tip: 请善用浏览器的搜索功能
 | token_10069_mcnist_mcgraf | 结构性原理 | - | - |
 | token_10070_aphris_pc | 中继器 | - | - |
 | token_10071_aglna2_agairp | “一会儿见！” | - | - |
+| token_10072_roland_rabbtr | 玛丽·安 | - | - |
+| token_10073_morphs_ghost | 卡尔顿 | - | - |
 | trap_079_allydonq | 猎潮的骑士 | Tide-Hunt Knight | 猟潮の騎士 |

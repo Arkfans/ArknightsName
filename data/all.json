@@ -2545,6 +2545,12 @@
       "zh_CN": "锡人"
     }
   },
+  "char_4152_morphs": {
+    "type": "OPERATOR",
+    "names": {
+      "zh_CN": "莫菲丝"
+    }
+  },
   "char_4155_talr": {
     "type": "OPERATOR",
     "names": {
@@ -2973,6 +2979,18 @@
       "en_US": "Blemishine",
       "ja_JP": "ブレミシャイン",
       "zh_CN": "瑕光"
+    }
+  },
+  "char_4240_roland": {
+    "type": "OPERATOR",
+    "names": {
+      "zh_CN": "罗兰"
+    }
+  },
+  "char_4241_renatu": {
+    "type": "OPERATOR",
+    "names": {
+      "zh_CN": "初旬"
     }
   },
   "char_4244_tocka": {
@@ -4161,6 +4179,18 @@
     "type": "TOKEN",
     "names": {
       "zh_CN": "“一会儿见！”"
+    }
+  },
+  "token_10072_roland_rabbtr": {
+    "type": "TOKEN",
+    "names": {
+      "zh_CN": "玛丽·安"
+    }
+  },
+  "token_10073_morphs_ghost": {
+    "type": "TOKEN",
+    "names": {
+      "zh_CN": "卡尔顿"
     }
   },
   "trap_079_allydonq": {
@@ -8089,6 +8119,12 @@
       "zh_CN": "“再度绽放”"
     }
   },
+  "trap_340_dctnode": {
+    "type": "TRAP",
+    "names": {
+      "zh_CN": "“觉醒道标”"
+    }
+  },
   "trap_341_dsjtzd": {
     "type": "TRAP",
     "names": {
@@ -11567,6 +11603,12 @@
       "zh_CN": "歧路幻影"
     }
   },
+  "char_188_helage@snow#9": {
+    "type": "SKIN",
+    "names": {
+      "zh_CN": "严霜之下"
+    }
+  },
   "char_190_clour@epoque#43": {
     "type": "SKIN",
     "names": {
@@ -13985,6 +14027,12 @@
     "type": "SKIN",
     "names": {
       "zh_CN": "常世之幻"
+    }
+  },
+  "char_4203_kichi@epoque#61": {
+    "type": "SKIN",
+    "names": {
+      "zh_CN": "幻梦奇境"
     }
   },
   "char_4204_mantra@sightseer#4": {
@@ -16712,7 +16760,7 @@
   "enemy_10130_pycpok": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "碎壳螈\n"
+      "zh_CN": "碎壳螈\r\n"
     }
   },
   "enemy_10130_pycpok_2": {
@@ -17422,7 +17470,7 @@
   "enemy_10193_ubhh_2": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "撬棍追捕者\n"
+      "zh_CN": "撬棍追捕者\r\n"
     }
   },
   "enemy_10194_ubdg": {
@@ -17464,7 +17512,7 @@
   "enemy_10197_ublyb": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "酗酒滋事者\n"
+      "zh_CN": "酗酒滋事者\r\n"
     }
   },
   "enemy_10197_ublyb_2": {
@@ -17792,7 +17840,7 @@
   "enemy_10222_agtski_2": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "勇争第一的矿工\n"
+      "zh_CN": "勇争第一的矿工\r\n"
     }
   },
   "enemy_10223_agtrac": {
@@ -17840,13 +17888,13 @@
   "enemy_10226_agprnk_2": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "惊艳事热衷者\n"
+      "zh_CN": "惊艳事热衷者\r\n"
     }
   },
   "enemy_10227_agbomb": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "“惊喜信件”\n"
+      "zh_CN": "“惊喜信件”\r\n"
     }
   },
   "enemy_10228_agball": {
@@ -17870,7 +17918,7 @@
   "enemy_10229_agactr_2": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "炫目刀技厨师\n"
+      "zh_CN": "炫目刀技厨师\r\n"
     }
   },
   "enemy_1022_dmage": {
@@ -17898,7 +17946,7 @@
   "enemy_10230_agkiro_2": {
     "type": "ENEMY",
     "names": {
-      "zh_CN": "热心肠老板\n"
+      "zh_CN": "热心肠老板\r\n"
     }
   },
   "enemy_10231_agpack": {
@@ -17929,6 +17977,90 @@
       "zh_CN": "隐形术师组长"
     }
   },
+  "enemy_10243_dctppr": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "飞天试卷"
+    }
+  },
+  "enemy_10243_dctppr_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "不及格试卷"
+    }
+  },
+  "enemy_10244_dctdog": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“吱呀”邮差"
+    }
+  },
+  "enemy_10244_dctdog_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“吱呀吱呀”邮差"
+    }
+  },
+  "enemy_10245_dcttur": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "邪恶钢笔"
+    }
+  },
+  "enemy_10245_dcttur_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "超级邪恶钢笔"
+    }
+  },
+  "enemy_10246_dcttus": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“沉重的知识”"
+    }
+  },
+  "enemy_10246_dcttus_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“沉重的知识”"
+    }
+  },
+  "enemy_10247_dctles": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "复仇向阳者"
+    }
+  },
+  "enemy_10247_dctles_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "火爆的复仇向阳者"
+    }
+  },
+  "enemy_10248_dctapm": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "林中怪屋"
+    }
+  },
+  "enemy_10248_dctapm_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "林中凶屋"
+    }
+  },
+  "enemy_10249_dctthf": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“雨天抱怨”"
+    }
+  },
+  "enemy_10249_dctthf_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "强烈的“雨天抱怨”"
+    }
+  },
   "enemy_1024_mortar": {
     "type": "ENEMY",
     "names": {
@@ -17943,6 +18075,36 @@
       "en_US": "Mortar Gunner Leader",
       "ja_JP": "砲兵隊長",
       "zh_CN": "炮击组长"
+    }
+  },
+  "enemy_10250_dctmst": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "简单视力表"
+    }
+  },
+  "enemy_10250_dctmst_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "复杂视力表"
+    }
+  },
+  "enemy_10251_dctpmg": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "悠闲的萨卡兹巫师"
+    }
+  },
+  "enemy_10251_dctpmg_2": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "忙碌的萨卡兹巫师"
+    }
+  },
+  "enemy_10252_dctmcn": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“梦境通讯”"
     }
   },
   "enemy_10253_dsjxb": {
@@ -25059,6 +25221,12 @@
       "zh_CN": "“超惊喜信件”"
     }
   },
+  "enemy_1599_dctwch": {
+    "type": "ENEMY",
+    "names": {
+      "zh_CN": "“邪恶巫婆”"
+    }
+  },
   "enemy_1602_blksnk": {
     "type": "ENEMY",
     "names": {
@@ -30482,6 +30650,12 @@
       "zh_CN": "感谢庆典累计签到"
     }
   },
+  "act56side": {
+    "type": "ACTIVITY",
+    "names": {
+      "zh_CN": "星星不愿入睡"
+    }
+  },
   "act56sign": {
     "type": "ACTIVITY",
     "names": {
@@ -34755,6 +34929,12 @@
     "type": "ITEM",
     "names": {
       "zh_CN": "失效的记录"
+    }
+  },
+  "act56side_token_gift": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "小仙女的赠礼"
     }
   },
   "act5bossrush_milestone_point": {
@@ -40255,6 +40435,12 @@
       "zh_CN": "锡人的信物"
     }
   },
+  "p_char_4152_morphs": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "莫菲丝的信物"
+    }
+  },
   "p_char_4155_talr": {
     "type": "ITEM",
     "names": {
@@ -40683,6 +40869,18 @@
       "en_US": "Blemishine's Token",
       "ja_JP": "ブレミシャインの印",
       "zh_CN": "瑕光的信物"
+    }
+  },
+  "p_char_4240_roland": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "罗兰的信物"
+    }
+  },
+  "p_char_4241_renatu": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "初旬的信物"
     }
   },
   "p_char_4244_tocka": {
@@ -44389,6 +44587,12 @@
     "type": "POOL",
     "names": {
       "zh_CN": "海渊巡游"
+    }
+  },
+  "SINGLE_80_0_1": {
+    "type": "POOL",
+    "names": {
+      "zh_CN": "惊奇幻想夜"
     }
   },
   "SPECIAL_54_0_5": {
@@ -49632,6 +49836,24 @@
       "zh_CN": "无畏招架"
     }
   },
+  "skchr_morphs_1": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "群星高高挂"
+    }
+  },
+  "skchr_morphs_2": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "闹钟静悄悄"
+    }
+  },
+  "skchr_morphs_3": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "美梦无尽时"
+    }
+  },
   "skchr_mortis_1": {
     "type": "SKILL",
     "names": {
@@ -50564,6 +50786,18 @@
       "zh_CN": "生命火种"
     }
   },
+  "skchr_renatu_1": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "无接触救助"
+    }
+  },
+  "skchr_renatu_2": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "标志重捕法"
+    }
+  },
   "skchr_rfalcn_2": {
     "type": "SKILL",
     "names": {
@@ -50650,6 +50884,18 @@
       "en_US": "Willing Burden",
       "ja_JP": "軛を背負う",
       "zh_CN": "自负此轭"
+    }
+  },
+  "skchr_roland_1": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "循心之所向"
+    }
+  },
+  "skchr_roland_2": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "行无涯之路"
     }
   },
   "skchr_rope_1": {
@@ -55564,6 +55810,12 @@
       "en_US": "Repertoire Announcement",
       "ja_JP": "カーテンコール",
       "zh_CN": "剧目宣告"
+    }
+  },
+  "sktok_dctnode_1": {
+    "type": "SKILL",
+    "names": {
+      "zh_CN": "“觉醒道标”"
     }
   },
   "sktok_dhdcr": {
@@ -68952,6 +69204,78 @@
       "zh_CN": "战争的艺术"
     }
   },
+  "act56side_01": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "小仙女"
+    }
+  },
+  "act56side_02": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "藏宝屋"
+    }
+  },
+  "act56side_03": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "兔子洞"
+    }
+  },
+  "act56side_04": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "忘忧乡"
+    }
+  },
+  "act56side_05": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "告别日"
+    }
+  },
+  "act56side_06": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "旧回忆"
+    }
+  },
+  "act56side_07": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "冒险记"
+    }
+  },
+  "act56side_08": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "奇妙夜"
+    }
+  },
+  "act56side_st01": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "童话伊始"
+    }
+  },
+  "act56side_st02": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "遗失的心"
+    }
+  },
+  "act56side_st03": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "天明以后"
+    }
+  },
+  "act56side_tr01": {
+    "type": "STAGE",
+    "names": {
+      "zh_CN": "幻想集"
+    }
+  },
   "act5bossrush_01": {
     "type": "STAGE",
     "names": {
@@ -76940,6 +77264,18 @@
       "zh_CN": "世纪之春"
     }
   },
+  "act56side_zone1": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "美梦时间"
+    }
+  },
+  "act56side_zone2": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "嬉闹惊梦"
+    }
+  },
   "act5bossrush_zone1": {
     "type": "ZONE",
     "names": {
@@ -78648,6 +78984,12 @@
       "zh_CN": "复还的羽兽"
     }
   },
+  "story_buildr_set_2_story_1": {
+    "type": "MEMORY",
+    "names": {
+      "zh_CN": "幸运口味冰激凌"
+    }
+  },
   "story_cammou_set_1_story_1": {
     "type": "MEMORY",
     "names": {
@@ -78868,6 +79210,12 @@
       "en_US": "A Fowl Through the Window",
       "ja_JP": "窓から飛び込んだ羽獣",
       "zh_CN": "飞进窗的羽兽"
+    }
+  },
+  "story_ctable_set_2_story_1": {
+    "type": "MEMORY",
+    "names": {
+      "zh_CN": "拂晓的乐声"
     }
   },
   "story_ctrail_set_1_story_1": {
@@ -80396,6 +80744,12 @@
       "zh_CN": "何须剑"
     }
   },
+  "story_renatu_set_1_story_1": {
+    "type": "MEMORY",
+    "names": {
+      "zh_CN": "星空下的归途"
+    }
+  },
   "story_rfalcn_set_1_story_1": {
     "type": "MEMORY",
     "names": {
@@ -81136,6 +81490,12 @@
       "en_US": "Lone Dance at the Old Factory",
       "ja_JP": "古工場のダンス",
       "zh_CN": "老工厂里的一支舞"
+    }
+  },
+  "story_windft_set_2_story_1": {
+    "type": "MEMORY",
+    "names": {
+      "zh_CN": "有用无用"
     }
   },
   "story_wintim_set_1_story_1": {

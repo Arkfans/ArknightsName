@@ -474,8 +474,27 @@ tip: 请善用浏览器的搜索功能
 | enemy_10232_aglina | 信使安洁莉娜 | - | - |
 | enemy_1023_jmage | 隐形术师 | Invisible Caster | 迷彩術師 |
 | enemy_1023_jmage_2 | 隐形术师组长 | Invisible Caster Leader | 迷彩術師隊長 |
+| enemy_10243_dctppr | 飞天试卷 | - | - |
+| enemy_10243_dctppr_2 | 不及格试卷 | - | - |
+| enemy_10244_dctdog | “吱呀”邮差 | - | - |
+| enemy_10244_dctdog_2 | “吱呀吱呀”邮差 | - | - |
+| enemy_10245_dcttur | 邪恶钢笔 | - | - |
+| enemy_10245_dcttur_2 | 超级邪恶钢笔 | - | - |
+| enemy_10246_dcttus | “沉重的知识” | - | - |
+| enemy_10246_dcttus_2 | “沉重的知识” | - | - |
+| enemy_10247_dctles | 复仇向阳者 | - | - |
+| enemy_10247_dctles_2 | 火爆的复仇向阳者 | - | - |
+| enemy_10248_dctapm | 林中怪屋 | - | - |
+| enemy_10248_dctapm_2 | 林中凶屋 | - | - |
+| enemy_10249_dctthf | “雨天抱怨” | - | - |
+| enemy_10249_dctthf_2 | 强烈的“雨天抱怨” | - | - |
 | enemy_1024_mortar | 炮手 | Mortar Gunner | 砲兵 |
 | enemy_1024_mortar_2 | 炮击组长 | Mortar Gunner Leader | 砲兵隊長 |
+| enemy_10250_dctmst | 简单视力表 | - | - |
+| enemy_10250_dctmst_2 | 复杂视力表 | - | - |
+| enemy_10251_dctpmg | 悠闲的萨卡兹巫师 | - | - |
+| enemy_10251_dctpmg_2 | 忙碌的萨卡兹巫师 | - | - |
+| enemy_10252_dctmcn | “梦境通讯” | - | - |
 | enemy_10253_dsjxb | “蚯蚓” | - | - |
 | enemy_10253_dsjxb_2 | “巨蚯蚓” | - | - |
 | enemy_10254_dsjarc | “蚊子” | - | - |
@@ -1377,6 +1396,7 @@ tip: 请善用浏览器的搜索功能
 | enemy_1594_presaint | 圣徒瓦列里奥 | - | - |
 | enemy_1595_agbmes | “酣睡飞行员” | - | - |
 | enemy_1596_agbmal | “超惊喜信件” | - | - |
+| enemy_1599_dctwch | “邪恶巫婆” | - | - |
 | enemy_1602_blksnk | 不死的黑蛇 | - | - |
 | enemy_1602_blksnk2 | 不死的黑蛇 | - | - |
 | enemy_1603_hlystp | 最后的圣愚 | - | - |

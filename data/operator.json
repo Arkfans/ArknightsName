@@ -1576,6 +1576,9 @@
     "ja_JP": "ブリキ",
     "zh_CN": "锡人"
   },
+  "char_4152_morphs": {
+    "zh_CN": "莫菲丝"
+  },
   "char_4155_talr": {
     "en_US": "Figurino",
     "ja_JP": "フィグリーノ",
@@ -1813,6 +1816,12 @@
     "en_US": "Blemishine",
     "ja_JP": "ブレミシャイン",
     "zh_CN": "瑕光"
+  },
+  "char_4240_roland": {
+    "zh_CN": "罗兰"
+  },
+  "char_4241_renatu": {
+    "zh_CN": "初旬"
   },
   "char_4244_tocka": {
     "zh_CN": "冻河"
