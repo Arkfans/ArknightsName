@@ -1989,6 +1989,9 @@
   "act47side_token_bottle": {
     "zh_CN": "天空氧气瓶"
   },
+  "act47side_token_bottle_rep_1": {
+    "zh_CN": "天空氧气瓶"
+  },
   "act48side_token_ostracon": {
     "zh_CN": "投票用的陶片"
   },
@@ -6859,6 +6862,9 @@
     "ja_JP": "サーミ風家具パックvol.2",
     "zh_CN": "萨米印象家具收藏包二"
   },
+  "uni_set_shipRoom": {
+    "zh_CN": "出苍白海家具收藏包"
+  },
   "uni_set_stage": {
     "en_US": "Break the Ice Furniture Pack",
     "ja_JP": "風雪一過家具パック",
@@ -7068,6 +7074,9 @@
     "en_US": "Robin's Personal Letter",
     "ja_JP": "ロビンの手紙",
     "zh_CN": "罗宾的私人信件"
+  },
+  "voucher_full_rosesa": {
+    "zh_CN": "瑰盐的私人信件"
   },
   "voucher_full_sidero": {
     "en_US": "Sideroca's Personal Letter",

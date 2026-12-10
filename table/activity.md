@@ -260,6 +260,7 @@ Event | なないろのお茶会 |
 | act46sre | 雪山降临1101 | - | - |
 | act47side | 未许之地 | - | - |
 | act47sign | 感谢庆典补给签到 | Thank-You Celebration Sign-In Resupplies | 大感謝祭補給スタンプ |
+| act47sre | 未许之地·复刻 | - | - |
 | act48side | 雅赛努斯复仇记 | - | - |
 | act48sign | 2025跨年纪念限时活动 | 2025 Commemorative Limited-Time Event | スタンプラリー |
 | act49side | 辞岁行 | - | - |

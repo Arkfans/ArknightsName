@@ -443,6 +443,7 @@ tip: 请善用浏览器的搜索功能
 | act46side_token_detector | 雪地用多功能探测器 | - | - |
 | act46side_token_detector_rep_1 | 雪地用多功能探测器 | - | - |
 | act47side_token_bottle | 天空氧气瓶 | - | - |
+| act47side_token_bottle_rep_1 | 天空氧气瓶 | - | - |
 | act48side_token_ostracon | 投票用的陶片 | - | - |
 | act49side_token_draft | 未定稿 | - | - |
 | act4bossrush_milestone_point | 试炼经验 | Trial EXP | 試練経験値 |
@@ -1512,6 +1513,7 @@ tip: 请善用浏览器的搜索功能
 | uni_set_rhineLab | 绿野幻梦家具收藏包 | Dorothy's Vision Furniture Pack | 翠玉の夢家具パック |
 | uni_set_samiRoom_1 | 萨米印象家具收藏包一 | Sami Impressions Furniture Pack I | サーミ風家具パックvol.1 |
 | uni_set_samiRoom_2 | 萨米印象家具收藏包二 | Sami Impressions Furniture Pack II | サーミ風家具パックvol.2 |
+| uni_set_shipRoom | 出苍白海家具收藏包 | - | - |
 | uni_set_stage | 风雪过境家具收藏包 | Break the Ice Furniture Pack | 風雪一過家具パック |
 | uni_set_taiko | 祭典娱乐室收藏包 | - | - |
 | uni_set_tailorShop | 揭幕者们家具收藏包 | - | - |
@@ -1560,6 +1562,7 @@ tip: 请善用浏览器的搜索功能
 | voucher_full_pianst | 车尔尼的私人信件 | Czerny's Personal Letter | ツェルニーの手紙 |
 | voucher_full_puzzle | 谜图的私人信件 | Puzzle's Personal Letter | パズルの手紙 |
 | voucher_full_robin | 罗宾的私人信件 | Robin's Personal Letter | ロビンの手紙 |
+| voucher_full_rosesa | 瑰盐的私人信件 | - | - |
 | voucher_full_sidero | 铸铁的私人信件 | Sideroca's Personal Letter | シデロカの手紙 |
 | voucher_full_slent2 | 淬羽赫默的私人信件 | Silence the Paradigmatic's Personal Letter | 淬羽サイレンスの手紙 |
 | voucher_full_snsant | 雪雉的私人信件 | Snowsant's Personal Letter | スノーズントの手紙 |

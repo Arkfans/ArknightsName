@@ -14055,6 +14055,12 @@
       "zh_CN": "小健将"
     }
   },
+  "char_4213_skybx@epoque#62": {
+    "type": "SKIN",
+    "names": {
+      "zh_CN": "探天"
+    }
+  },
   "char_4215_buddy@mh#2": {
     "type": "SKIN",
     "names": {
@@ -30463,6 +30469,12 @@
       "zh_CN": "感谢庆典补给签到"
     }
   },
+  "act47sre": {
+    "type": "ACTIVITY",
+    "names": {
+      "zh_CN": "未许之地·复刻"
+    }
+  },
   "act48side": {
     "type": "ACTIVITY",
     "names": {
@@ -34705,6 +34717,12 @@
     }
   },
   "act47side_token_bottle": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "天空氧气瓶"
+    }
+  },
+  "act47side_token_bottle_rep_1": {
     "type": "ITEM",
     "names": {
       "zh_CN": "天空氧气瓶"
@@ -42781,6 +42799,12 @@
       "zh_CN": "萨米印象家具收藏包二"
     }
   },
+  "uni_set_shipRoom": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "出苍白海家具收藏包"
+    }
+  },
   "uni_set_stage": {
     "type": "ITEM",
     "names": {
@@ -43133,6 +43157,12 @@
       "en_US": "Robin's Personal Letter",
       "ja_JP": "ロビンの手紙",
       "zh_CN": "罗宾的私人信件"
+    }
+  },
+  "voucher_full_rosesa": {
+    "type": "ITEM",
+    "names": {
+      "zh_CN": "瑰盐的私人信件"
     }
   },
   "voucher_full_sidero": {
@@ -44593,6 +44623,12 @@
     "type": "POOL",
     "names": {
       "zh_CN": "惊奇幻想夜"
+    }
+  },
+  "SINGLE_80_0_3": {
+    "type": "POOL",
+    "names": {
+      "zh_CN": "现实之上六百米"
     }
   },
   "SPECIAL_54_0_5": {
@@ -77130,6 +77166,18 @@
       "zh_CN": "逃离哥伦比亚"
     }
   },
+  "act47sre_zone1": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "天空生活展会"
+    }
+  },
+  "act47sre_zone2": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "逃离哥伦比亚"
+    }
+  },
   "act48side_zone1": {
     "type": "ZONE",
     "names": {
@@ -78100,6 +78148,18 @@
     "type": "ZONE",
     "names": {
       "zh_CN": "喀兰之心"
+    }
+  },
+  "permanent_sidestory_36_zone1": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "天空生活展会"
+    }
+  },
+  "permanent_sidestory_36_zone2": {
+    "type": "ZONE",
+    "names": {
+      "zh_CN": "逃离哥伦比亚"
     }
   },
   "permanent_sidestory_3_zone1": {

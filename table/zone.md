@@ -259,6 +259,8 @@ tip: 请善用浏览器的搜索功能
 | act46sre_zone3 | 喀兰之心 | - | - |
 | act47side_zone1 | 天空生活展会 | - | - |
 | act47side_zone2 | 逃离哥伦比亚 | - | - |
+| act47sre_zone1 | 天空生活展会 | - | - |
+| act47sre_zone2 | 逃离哥伦比亚 | - | - |
 | act48side_zone1 | 神殿仪式 | - | - |
 | act48side_zone2 | 街头戏剧 | - | - |
 | act49side_zone1 | 霜秋实录 | - | - |
@@ -393,6 +395,8 @@ tip: 请善用浏览器的搜索功能
 | permanent_sidestory_35_zone1 | 圣巡之旅 | - | - |
 | permanent_sidestory_35_zone2 | 变革之路 | - | - |
 | permanent_sidestory_35_zone3 | 喀兰之心 | - | - |
+| permanent_sidestory_36_zone1 | 天空生活展会 | - | - |
+| permanent_sidestory_36_zone2 | 逃离哥伦比亚 | - | - |
 | permanent_sidestory_3_zone1 | 下城区 | Downtown | 繁華街 |
 | permanent_sidestory_3_zone2 | 东部郊区 | Eastern Suburbs | 東部郊外 |
 | permanent_sidestory_4_zone1 | 议事高塔 | Capitol Spire | 大議事塔 |

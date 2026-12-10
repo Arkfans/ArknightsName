@@ -1921,6 +1921,7 @@ tip: 请善用浏览器的搜索功能
 | char_4204_mantra@sightseer#4 | 万籁俱寂 | - | - |
 | char_4207_branch@yun#10 | 撷香霭 | - | - |
 | char_420_flamtl@game#2 | 小健将 | Sport For All | サイバー闘技者 |
+| char_4213_skybx@epoque#62 | 探天 | - | - |
 | char_4215_buddy@mh#2 | 露营时间喵！ | - | - |
 | char_4217_makoto@p3r#1 | 见证荣光 | - | - |
 | char_4218_aigis@p3r#1 | 静思真谛 | - | - |
@@ -4131,6 +4132,7 @@ Event | なないろのお茶会 |
 | act46sre | 雪山降临1101 | - | - |
 | act47side | 未许之地 | - | - |
 | act47sign | 感谢庆典补给签到 | Thank-You Celebration Sign-In Resupplies | 大感謝祭補給スタンプ |
+| act47sre | 未许之地·复刻 | - | - |
 | act48side | 雅赛努斯复仇记 | - | - |
 | act48sign | 2025跨年纪念限时活动 | 2025 Commemorative Limited-Time Event | スタンプラリー |
 | act49side | 辞岁行 | - | - |
@@ -4701,6 +4703,7 @@ Event | なないろのお茶会 |
 | act46side_token_detector | 雪地用多功能探测器 | - | - |
 | act46side_token_detector_rep_1 | 雪地用多功能探测器 | - | - |
 | act47side_token_bottle | 天空氧气瓶 | - | - |
+| act47side_token_bottle_rep_1 | 天空氧气瓶 | - | - |
 | act48side_token_ostracon | 投票用的陶片 | - | - |
 | act49side_token_draft | 未定稿 | - | - |
 | act4bossrush_milestone_point | 试炼经验 | Trial EXP | 試練経験値 |
@@ -5770,6 +5773,7 @@ Event | なないろのお茶会 |
 | uni_set_rhineLab | 绿野幻梦家具收藏包 | Dorothy's Vision Furniture Pack | 翠玉の夢家具パック |
 | uni_set_samiRoom_1 | 萨米印象家具收藏包一 | Sami Impressions Furniture Pack I | サーミ風家具パックvol.1 |
 | uni_set_samiRoom_2 | 萨米印象家具收藏包二 | Sami Impressions Furniture Pack II | サーミ風家具パックvol.2 |
+| uni_set_shipRoom | 出苍白海家具收藏包 | - | - |
 | uni_set_stage | 风雪过境家具收藏包 | Break the Ice Furniture Pack | 風雪一過家具パック |
 | uni_set_taiko | 祭典娱乐室收藏包 | - | - |
 | uni_set_tailorShop | 揭幕者们家具收藏包 | - | - |
@@ -5818,6 +5822,7 @@ Event | なないろのお茶会 |
 | voucher_full_pianst | 车尔尼的私人信件 | Czerny's Personal Letter | ツェルニーの手紙 |
 | voucher_full_puzzle | 谜图的私人信件 | Puzzle's Personal Letter | パズルの手紙 |
 | voucher_full_robin | 罗宾的私人信件 | Robin's Personal Letter | ロビンの手紙 |
+| voucher_full_rosesa | 瑰盐的私人信件 | - | - |
 | voucher_full_sidero | 铸铁的私人信件 | Sideroca's Personal Letter | シデロカの手紙 |
 | voucher_full_slent2 | 淬羽赫默的私人信件 | Silence the Paradigmatic's Personal Letter | 淬羽サイレンスの手紙 |
 | voucher_full_snsant | 雪雉的私人信件 | Snowsant's Personal Letter | スノーズントの手紙 |
@@ -6037,6 +6042,7 @@ Event | なないろのお茶会 |
 | SINGLE_75_0_3 | 永不落幕 | - | - |
 | SINGLE_78_0_1 | 海渊巡游 | - | - |
 | SINGLE_80_0_1 | 惊奇幻想夜 | - | - |
+| SINGLE_80_0_3 | 现实之上六百米 | - | - |
 | SPECIAL_54_0_5 | 定向甄选 | - | - |
 | SPECIAL_59_0_3 | 定向甄选 | - | - |
 | SPECIAL_61_0_3 | 定向甄选 | - | - |
@@ -10403,6 +10409,8 @@ Event | なないろのお茶会 |
 | act46sre_zone3 | 喀兰之心 | - | - |
 | act47side_zone1 | 天空生活展会 | - | - |
 | act47side_zone2 | 逃离哥伦比亚 | - | - |
+| act47sre_zone1 | 天空生活展会 | - | - |
+| act47sre_zone2 | 逃离哥伦比亚 | - | - |
 | act48side_zone1 | 神殿仪式 | - | - |
 | act48side_zone2 | 街头戏剧 | - | - |
 | act49side_zone1 | 霜秋实录 | - | - |
@@ -10537,6 +10545,8 @@ Event | なないろのお茶会 |
 | permanent_sidestory_35_zone1 | 圣巡之旅 | - | - |
 | permanent_sidestory_35_zone2 | 变革之路 | - | - |
 | permanent_sidestory_35_zone3 | 喀兰之心 | - | - |
+| permanent_sidestory_36_zone1 | 天空生活展会 | - | - |
+| permanent_sidestory_36_zone2 | 逃离哥伦比亚 | - | - |
 | permanent_sidestory_3_zone1 | 下城区 | Downtown | 繁華街 |
 | permanent_sidestory_3_zone2 | 东部郊区 | Eastern Suburbs | 東部郊外 |
 | permanent_sidestory_4_zone1 | 议事高塔 | Capitol Spire | 大議事塔 |
